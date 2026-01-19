@@ -4,7 +4,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using static Define;
-using LongriverSDKNS;
 
 public class Setting_Popup : UI_Popup
 {
@@ -63,11 +62,6 @@ public class Setting_Popup : UI_Popup
 
             GetTextMesh(Texts.OnText).gameObject.SetActive(Managers.LocalData.Volume);
             GetTextMesh(Texts.OffText).gameObject.SetActive(!Managers.LocalData.Volume);
-        });
-
-        GetButton(Buttons.RestorePurchaseBtn).AddButtonEvent(() =>
-        {
-            LongriverSDKUserPayment.instance.restorePurchases();
         });
 
         GetButton(Buttons.LanguageBtn).AddButtonEvent(() =>

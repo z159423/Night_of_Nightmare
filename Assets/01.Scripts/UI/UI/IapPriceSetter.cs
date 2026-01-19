@@ -11,18 +11,18 @@ public class IapPriceSetter : MonoBehaviour
     private Text text;
     private TextMeshProUGUI tmp;
 
-    private void Start()
-    {
-        if (GetComponent<Text>() != null)
-            text = GetComponent<Text>();
+    // private void Start()
+    // {
+    //     if (GetComponent<Text>() != null)
+    //         text = GetComponent<Text>();
 
-        if (GetComponent<TextMeshProUGUI>() != null)
-            tmp = GetComponent<TextMeshProUGUI>();
+    //     if (GetComponent<TextMeshProUGUI>() != null)
+    //         tmp = GetComponent<TextMeshProUGUI>();
 
-        if (text != null)
-            text.text = Managers.IAP.GetLocalizedPrice(productID);
+    //     if (text != null)
+    //         text.text = Managers.IAP.GetLocalizedPrice(productID);
 
-        if (tmp != null)
-            tmp.text = Managers.IAP.GetLocalizedPrice(productID);
-    }
+    //     if (tmp != null)
+    //         tmp.text = Managers.IAP.GetLocalizedPrice(productID);
+    // }
 }

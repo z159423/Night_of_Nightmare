@@ -233,17 +233,17 @@ public class GameManager : MonoBehaviour
 
         Managers.Camera.cameras[GameMode.Map].Follow = Managers.Game.playerCharactor.transform;
 
-        if (Managers.LocalData.PlayerWinCount >= 5)
-        {
-            Managers.Ad.ShowInterstitialAd();
-        }
-        else if (Managers.LocalData.PlayerWinCount >= 2)
-        {
-            if (Random.value < 0.5f)
-            {
-                Managers.Ad.ShowInterstitialAd();
-            }
-        }
+        // if (Managers.LocalData.PlayerWinCount >= 5)
+        // {
+        //     Managers.Ad.ShowInterstitialAd();
+        // }
+        // else if (Managers.LocalData.PlayerWinCount >= 2)
+        // {
+        //     if (Random.value < 0.5f)
+        //     {
+        //         Managers.Ad.ShowInterstitialAd();
+        //     }
+        // }
 
         if (goldRvBonus)
         {

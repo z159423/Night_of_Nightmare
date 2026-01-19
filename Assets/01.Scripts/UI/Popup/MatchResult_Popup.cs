@@ -86,15 +86,15 @@ public class MatchResult_Popup : UI_Popup
             // {
             //광고 보고 잼 4배 추가로 획득
             //이긴 경우 이 버튼 클릭하면 RV 광고 재생
-            Managers.Ad.ShowRewardAd(() =>
-            {
-                Managers.LocalData.PlayerGemCount += GemCount * 3;
+            // Managers.Ad.ShowRewardAd(() =>
+            // {
+            //     Managers.LocalData.PlayerGemCount += GemCount * 3;
 
-                Managers.Game.StartCoroutine(sound());
-                // Managers.Audio.PlaySound("snd_get_item");
+            //     Managers.Game.StartCoroutine(sound());
+            //     // Managers.Audio.PlaySound("snd_get_item");
 
-                Exit();
-            });
+            //     Exit();
+            // });
             // }
             // else
             // {

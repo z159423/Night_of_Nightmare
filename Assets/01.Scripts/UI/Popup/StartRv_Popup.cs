@@ -69,13 +69,13 @@ public class StartRv_Popup : UI_Popup
 
         GetButton(Buttons.RvBtn).AddButtonEvent(() =>
         {
-            Managers.Ad.ShowRewardAd(() =>
-            {
-                onShowRv?.Invoke();
-                ClosePop(gameObject.FindRecursive("Panel").transform);
+            // Managers.Ad.ShowRewardAd(() =>
+            // {
+            //     onShowRv?.Invoke();
+            //     ClosePop(gameObject.FindRecursive("Panel").transform);
 
-                Managers.Audio.PlaySound("snd_get_item");
-            });
+            //     Managers.Audio.PlaySound("snd_get_item");
+            // });
         }, false);
     }
 }

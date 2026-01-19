@@ -234,10 +234,10 @@ public class UI_GameScene_Map : UI_Scene
                 }
                 else
                 {
-                    Managers.Ad.ShowRewardAd(() =>
-                    {
-                        StartCoroutine(StartFireBoost(true));
-                    });
+                    // Managers.Ad.ShowRewardAd(() =>
+                    // {
+                    //     StartCoroutine(StartFireBoost(true));
+                    // });
                 }
             }
         });
@@ -257,10 +257,10 @@ public class UI_GameScene_Map : UI_Scene
                 }
                 else
                 {
-                    Managers.Ad.ShowRewardAd(() =>
-                    {
-                        StartCoroutine(StartShieldBoost(true));
-                    });
+                    // Managers.Ad.ShowRewardAd(() =>
+                    // {
+                    //     StartCoroutine(StartShieldBoost(true));
+                    // });
                 }
             }
         });
@@ -280,10 +280,10 @@ public class UI_GameScene_Map : UI_Scene
                 }
                 else
                 {
-                    Managers.Ad.ShowRewardAd(() =>
-                    {
-                        StartCoroutine(StartHammerBoost(true));
-                    });
+                    // Managers.Ad.ShowRewardAd(() =>
+                    // {
+                    //     StartCoroutine(StartHammerBoost(true));
+                    // });
                 }
             }
         });

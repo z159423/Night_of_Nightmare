@@ -15,6 +15,6 @@ MonoBehaviour:
   charactorType: 0
   nameKey: global.str_character_name_1
   descriptionKey: global.str_character_desc_1
-  purchaseType: 0
-  requireGem: 0
+  purchaseType: 1
+  requireGem: 3000
   iapKey: 

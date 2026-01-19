@@ -160,7 +160,7 @@ public class CharactorSelect_Popup : UI_Popup
                         productId = "character_scientist";
 
                     GetTextMesh(Texts.SelectText).gameObject.SetActive(true);
-                    GetTextMesh(Texts.SelectText).text = Managers.IAP.GetLocalizedPrice(productId);
+                    // GetTextMesh(Texts.SelectText).text = Managers.IAP.GetLocalizedPrice(productId);
 
                     GetButton(Buttons.SelectBtn).GetComponent<Image>().sprite = btnSprites[0];
 
@@ -168,14 +168,14 @@ public class CharactorSelect_Popup : UI_Popup
                     {
                         //TODO: IAP 구매 로직 추가
 
-                        Managers.IAP.PurchaseStart(productId, () =>
-                        {
-                            Managers.LocalData.SetCharactorOwned(charactorData.charactorType, true);
-                            Managers.Game.ChangePlayerCharactor(selectedType);
-                            UpdateUI();
+                        // Managers.IAP.PurchaseStart(productId, () =>
+                        // {
+                        //     Managers.LocalData.SetCharactorOwned(charactorData.charactorType, true);
+                        //     Managers.Game.ChangePlayerCharactor(selectedType);
+                        //     UpdateUI();
 
-                            Managers.Audio.PlaySound("snd_get_item");
-                        });
+                        //     Managers.Audio.PlaySound("snd_get_item");
+                        // });
                     });
                 }
                 else if (charactorData.purchaseType == Define.CharactorPurchaseType.Gem)

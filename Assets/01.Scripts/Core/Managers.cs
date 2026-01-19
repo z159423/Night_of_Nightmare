@@ -15,8 +15,6 @@ public class Managers : SingletonStatic<Managers>
     public static LocalDataManager LocalData { get; set; } = new LocalDataManager();
     public static GameManager Game { get; set; } = new GameManager();
     public static CameraManager Camera { get; set; } = new CameraManager();
-    public static IapManager IAP { get; set; } = new IapManager();
-    public static AdManager Ad { get; set; } = new AdManager();
     public static AttendanceManager Attendance { get; set; } = new AttendanceManager();
     public static PushManager Push { get; set; } = new PushManager();
     public static SessionRewardManager SessionReward { get; set; } = new SessionRewardManager();
@@ -38,8 +36,6 @@ public class Managers : SingletonStatic<Managers>
         Game = transform.AddComponent<GameManager>();
         Camera = transform.AddComponent<CameraManager>();
         Audio = transform.AddComponent<AudioManager>();
-        IAP = transform.AddComponent<IapManager>();
-        Ad = transform.AddComponent<AdManager>();
         Attendance = transform.AddComponent<AttendanceManager>();
         Push = transform.AddComponent<PushManager>();
         SessionReward = transform.AddComponent<SessionRewardManager>();

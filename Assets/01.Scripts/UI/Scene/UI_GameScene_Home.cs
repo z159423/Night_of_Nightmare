@@ -6,7 +6,6 @@ using UnityEngine.UI;
 using UnityEditor;
 using DG.Tweening;
 using Unity.VisualScripting;
-using LongriverSDKNS;
 
 public class UI_GameScene_Home : UI_Scene
 {
