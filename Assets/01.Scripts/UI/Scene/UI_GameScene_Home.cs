@@ -415,9 +415,8 @@ public class UI_GameScene_Home : UI_Scene
         }
         else
         {
-            // 다른 팝업들은 슬라이드 아웃 애니메이션
-            float moveValue = selectedLowerBtnType == LowerBtnTypes.BoostBtn ? 1500f : -1500f;
-            currentPopup.transform.DOLocalMoveX(moveValue, 0.5f).SetEase(Ease.InCubic).OnComplete(() =>
+            // 다른 팝업들은 스케일 다운 애니메이션
+            currentPopup.transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic).OnComplete(() =>
             {
                 currentPopup.ClosePopupUI();
                 currentPopup = null;
@@ -519,9 +518,8 @@ public class UI_GameScene_Home : UI_Scene
         }
         else if (from == LowerBtnTypes.HomeBtn)
         {
-            // 게임 버튼들을 화면 밖으로
-            float moveX = (to == LowerBtnTypes.ShopBtn) ? 1500f : -1500f;
-            AnimateGameButtonsOut(moveX);
+            // 게임 버튼들을 작게 사라지게
+            AnimateGameButtonsOut();
         }
     }
 
@@ -536,10 +534,10 @@ public class UI_GameScene_Home : UI_Scene
             .OnComplete(() => GetButton(Buttons.ChallengeModeBtn).transform.DOScale(1, 0.3f));
     }
 
-    private void AnimateGameButtonsOut(float moveX)
+    private void AnimateGameButtonsOut()
     {
-        GetButton(Buttons.RankModeBtn).transform.DOLocalMoveX(moveX, 0.5f).SetEase(Ease.InCubic);
-        GetButton(Buttons.ChallengeModeBtn).transform.DOLocalMoveX(moveX, 0.5f).SetEase(Ease.InCubic);
+        GetButton(Buttons.RankModeBtn).transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic);
+        GetButton(Buttons.ChallengeModeBtn).transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic);
     }
 
     private void AnimateLowerMenu(LowerBtnTypes from, LowerBtnTypes to)

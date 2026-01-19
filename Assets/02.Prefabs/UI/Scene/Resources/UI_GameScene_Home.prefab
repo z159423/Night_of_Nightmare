@@ -1376,7 +1376,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &6963053511672183708
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1393,10 +1393,10 @@ RectTransform:
   - {fileID: 2973070900628044684}
   m_Father: {fileID: 348326811558547496}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 120, y: -90}
+  m_SizeDelta: {x: 240, y: 180}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1417487698824761446
 CanvasRenderer:
@@ -3573,7 +3573,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2341619652235525087
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3590,9 +3590,9 @@ RectTransform:
   - {fileID: 3837615344762023153}
   m_Father: {fileID: 7321228779629962516}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 79.78635, y: -440}
   m_SizeDelta: {x: 110, y: 116}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8403851320657405891
@@ -4758,7 +4758,7 @@ RectTransform:
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1200, y: 180}
+  m_SizeDelta: {x: 900, y: 180}
   m_Pivot: {x: 1, y: 0}
 --- !u!222 &1751127516717631249
 CanvasRenderer:
@@ -6178,7 +6178,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: -53.000023}
-  m_SizeDelta: {x: -108, y: 0}
+  m_SizeDelta: {x: -108, y: 141.96582}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5771067118177131776
 CanvasRenderer:
@@ -6250,7 +6250,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &3520392394275298458
 RectTransform:
   m_ObjectHideFlags: 0
