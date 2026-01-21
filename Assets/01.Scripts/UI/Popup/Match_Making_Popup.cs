@@ -58,12 +58,11 @@ public class Match_Making_Popup : UI_Popup
         OnShowStartRv();
         OpenAnimation();
 
-        GetButton(Buttons.ExitBtn).gameObject.SetActive(Managers.LocalData.PlayerGameCount > 0);
+        // GetButton(Buttons.ExitBtn).gameObject.SetActive(Managers.LocalData.PlayerGameCount > 0);
 
         Managers.Tutorial.StartTutorial(GetButton(Buttons.MatchBtn), PlayerTutorialStep.StartMatching);
 
-        GetButton(Buttons.RankModeRvBtn).gameObject.SetActive(Managers.LocalData.PlayerGameCount >= 1 && (!Managers.Game.goldRvBonus && !Managers.Game.energyRvBonus));
-
+        // GetButton(Buttons.RankModeRvBtn).gameObject.SetActive(Managers.LocalData.PlayerGameCount >= 1 && (!Managers.Game.goldRvBonus && !Managers.Game.energyRvBonus));
     }
 
     void Update()

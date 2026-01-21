@@ -138,11 +138,11 @@ public class MatchResult_Popup : UI_Popup
 
             GetButton(Buttons.ClaimBtn).transform.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
 
-            yield return new WaitForSeconds(1.5f);
+            // yield return new WaitForSeconds(1.5f);
 
-            GetButton(Buttons.NoThanksBtn).GetComponent<CanvasGroup>().alpha = 0f;
-            GetButton(Buttons.NoThanksBtn).gameObject.SetActive(true);
-            GetButton(Buttons.NoThanksBtn).GetComponent<CanvasGroup>().DOFade(1f, 2f);
+            // GetButton(Buttons.NoThanksBtn).GetComponent<CanvasGroup>().alpha = 0f;
+            // GetButton(Buttons.NoThanksBtn).gameObject.SetActive(true);
+            // GetButton(Buttons.NoThanksBtn).GetComponent<CanvasGroup>().DOFade(1f, 2f);
         }
     }
 
@@ -160,12 +160,10 @@ public class MatchResult_Popup : UI_Popup
         // 공통 GemCountText, NoThanksGemCountText, RVIcon, ResultTitle, ClaimText
         int claimGem = GemCount * 3;
         GetTextMesh(Texts.GemCountText).text = $"x {claimGem}";
-        GetTextMesh(Texts.NoThanksGemCountText).text = $"x {GemCount}";
-        GetImage(Images.RVIcon).gameObject.SetActive(true);
+        // GetTextMesh(Texts.NoThanksGemCountText).text = $"x {GemCount}";
+        // GetImage(Images.RVIcon).gameObject.SetActive(true);
         GetTextMesh(Texts.ResultTitle).text = Managers.Localize.GetText(isWin ? "global.str_win_reward" : "global.str_lose");
-        GetTextMesh(Texts.ClaimText).text = isWin
-            ? Managers.Localize.GetDynamicText("global.str_claim_reward", 3.ToString())
-            : Managers.Localize.GetText("global.str_claim");
+        GetTextMesh(Texts.ClaimText).text =  Managers.Localize.GetText("global.str_claim");
 
         if (isChallengeMode)
         {
