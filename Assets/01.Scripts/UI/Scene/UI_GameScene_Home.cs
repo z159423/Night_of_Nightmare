@@ -350,7 +350,7 @@ public class UI_GameScene_Home : UI_Scene
         });
 
 
-        GetButton(Buttons.RandomBoxRvBtn).gameObject.SetActive(ShouldShowRandomBoxRvBtn());
+        // GetButton(Buttons.RandomBoxRvBtn).gameObject.SetActive(ShouldShowRandomBoxRvBtn());
 
         GetButton(Buttons.RandomBoxRvBtn).AddButtonEvent(() =>
         {

@@ -3124,7 +3124,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5091277031776358394, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_text
-      value: X4
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 5091277031776358394, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
+      propertyPath: m_fontSize
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 5656026819177912454, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: rewardMin
@@ -3133,7 +3137,7 @@ PrefabInstance:
     - target: {fileID: 5929768710994560629, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: c4eb773c03988384fad7fcccf87f1336, type: 3}
+      objectReference: {fileID: 21300000, guid: 26e9a5d19652838448dd9742c98857c5, type: 3}
     - target: {fileID: 7596556523765847935, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_text
       value: 10 Min
@@ -3356,7 +3360,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5091277031776358394, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_text
-      value: X2
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 5091277031776358394, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_fontSize
@@ -3369,7 +3373,7 @@ PrefabInstance:
     - target: {fileID: 5929768710994560629, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: c4eb773c03988384fad7fcccf87f1336, type: 3}
+      objectReference: {fileID: 21300000, guid: 26e9a5d19652838448dd9742c98857c5, type: 3}
     - target: {fileID: 7596556523765847935, guid: 4214a7cc174c27e49aab181f73adedb2, type: 3}
       propertyPath: m_text
       value: 10 Min

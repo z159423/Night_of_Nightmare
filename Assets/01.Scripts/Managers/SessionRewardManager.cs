@@ -193,8 +193,8 @@ public class SessionRewardManager : MonoBehaviour
                     break;
 
                 case 20:
-                    Managers.LocalData.PlayerRvTicketCount += 2;
-                    items.Add((Define.ItemType.Ticket, uiParticleMarkerType.TicketIcon));
+                    Managers.LocalData.PlayerGemCount += 200;
+                    items.Add((Define.ItemType.Gem, uiParticleMarkerType.GemIcon));
                     break;
 
                 case 30:
@@ -214,8 +214,8 @@ public class SessionRewardManager : MonoBehaviour
                     break;
 
                 case 50:
-                    Managers.LocalData.PlayerRvTicketCount += 4;
-                    items.Add((Define.ItemType.Ticket, uiParticleMarkerType.TicketIcon));
+                    Managers.LocalData.PlayerGemCount += 400;
+                    items.Add((Define.ItemType.Gem, uiParticleMarkerType.GemIcon));
                     break;
 
                 case 60:
