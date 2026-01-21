@@ -64,8 +64,7 @@ public class TutorialTouchBox : UI_Popup
             var bubble = Managers.Resource.Instantiate("TutorialBubbleUI", transform).GetComponent<TutorialBubbleUI>();
             bubble.Init();
             var bubbleRect = bubble.GetComponent<RectTransform>();
-            bubbleRect.position = new Vector2(0, myRect.position.y);
-            bubbleRect.localPosition = new Vector2(0, bubbleRect.localPosition.y);
+            bubbleRect.position = new Vector2(myRect.localPosition.x - 530, myRect.position.y);
             bubble.SetText((PlayerTutorialStep)tutorialIndex);
         }
     }
