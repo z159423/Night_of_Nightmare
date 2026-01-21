@@ -59,9 +59,10 @@ public class MatchResult_Popup : UI_Popup
 
         GetButton(Buttons.ContinueBtn).gameObject.SetActive(false);
         GetButton(Buttons.NoThanksBtn).gameObject.SetActive(false);
+        GetImage(Images.RVIcon).gameObject.SetActive(false);
 
         GetTextMesh(Texts.GemText).text = Managers.LocalData.PlayerGemCount.ToString();
-        GetTextMesh(Texts.TicketCount).text = Managers.LocalData.PlayerRvTicketCount.ToString();
+        GetTextMesh(Texts.TicketCount).gameObject.SetActive(false);
 
         var lastTier = Define.GetTierByScore(Managers.Game.lastRankPoint);
         GetImage(Images.RankImage).sprite = Managers.Resource.Load<Sprite>($"Tier/{lastTier.ToString()}");
@@ -82,6 +83,11 @@ public class MatchResult_Popup : UI_Popup
 
         GetButton(Buttons.ClaimBtn).AddButtonEvent(() =>
         {
+            Managers.LocalData.PlayerGemCount += GemCount;
+            Managers.Audio.PlaySound("snd_get_item");
+            Exit();
+            return;
+
             // if (iswin)
             // {
             //광고 보고 잼 4배 추가로 획득
@@ -158,10 +164,10 @@ public class MatchResult_Popup : UI_Popup
         GetTextMesh(Texts.RankingPointDiffText).text = (isWin ? "+" : "-") + point.ToString();
 
         // 공통 GemCountText, NoThanksGemCountText, RVIcon, ResultTitle, ClaimText
-        int claimGem = GemCount * 3;
+        int claimGem = GemCount;
         GetTextMesh(Texts.GemCountText).text = $"x {claimGem}";
         // GetTextMesh(Texts.NoThanksGemCountText).text = $"x {GemCount}";
-        // GetImage(Images.RVIcon).gameObject.SetActive(true);
+        GetImage(Images.RVIcon).gameObject.SetActive(false);
         GetTextMesh(Texts.ResultTitle).text = Managers.Localize.GetText(isWin ? "global.str_win_reward" : "global.str_lose");
         GetTextMesh(Texts.ClaimText).text =  Managers.Localize.GetText("global.str_claim");
 

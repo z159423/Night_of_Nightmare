@@ -93,11 +93,6 @@ public class UI_GameScene_Map : UI_Scene
             GetTextMesh(Texts.EnergyCount).text = Managers.Game.playerData.energy.ToString();
         });
 
-        this.SetListener(GameObserverType.Game.OnChangeTicketCount, () =>
-        {
-            GetTextMesh(Texts.TicketCount).text = Managers.LocalData.PlayerRvTicketCount.ToString();
-        });
-
         this.SetListener(GameObserverType.Game.OnChangeBoostItemCount, () =>
         {
             UpdateBoostItemUI();
@@ -108,8 +103,6 @@ public class UI_GameScene_Map : UI_Scene
 
         GetTextMesh(Texts.GoldText).text = Managers.Game.playerData.coin.ToString();
         GetTextMesh(Texts.EnergyCount).text = Managers.Game.playerData.energy.ToString();
-        GetTextMesh(Texts.TicketCount).text = Managers.LocalData.PlayerRvTicketCount.ToString();
-
         StartTutorial();
 
         this.SetListener(GameObserverType.Game.OnPlayerTutorialActing, () =>
@@ -318,11 +311,8 @@ public class UI_GameScene_Map : UI_Scene
             Managers.Game.GameOver();
         });
 
-        GetButton(Buttons.AdTicket).AddButtonEvent(() =>
-        {
-            Managers.LocalData.CheatMode = Managers.LocalData.CheatMode == 0 ? 1 : 0;
-            GameObserver.Call(GameObserverType.Game.OnCheatModeOn);
-        });
+        GetButton(Buttons.AdTicket).gameObject.SetActive(false);
+        GetTextMesh(Texts.TicketCount).gameObject.SetActive(false);
 
         cheatBtns = gameObject.FindRecursive("CheatBtn").transform;
 
@@ -679,38 +669,13 @@ public class UI_GameScene_Map : UI_Scene
         GetTextMesh(Texts.BoostShieldCountText).text = Managers.LocalData.GetBoostItemCount(Define.BoostType.HolyProtection).ToString();
         GetTextMesh(Texts.BoostHammerCountText).text = Managers.LocalData.GetBoostItemCount(Define.BoostType.HammerThrow).ToString();
 
-        if (Managers.LocalData.GetBoostItemCount(Define.BoostType.Overheat) > 0)
-        {
-            GetTextMesh(Texts.BoostFireCountText).transform.parent.gameObject.SetActive(true);
-            GetImage(Images.BoostFireRvIcon).gameObject.SetActive(false);
-        }
-        else
-        {
-            GetTextMesh(Texts.BoostFireCountText).transform.parent.gameObject.SetActive(false);
-            GetImage(Images.BoostFireRvIcon).gameObject.SetActive(true);
-        }
+        GetTextMesh(Texts.BoostFireCountText).transform.parent.gameObject.SetActive(true);
+        GetTextMesh(Texts.BoostShieldCountText).transform.parent.gameObject.SetActive(true);
+        GetTextMesh(Texts.BoostHammerCountText).transform.parent.gameObject.SetActive(true);
 
-        if (Managers.LocalData.GetBoostItemCount(Define.BoostType.HolyProtection) > 0)
-        {
-            GetTextMesh(Texts.BoostShieldCountText).transform.parent.gameObject.SetActive(true);
-            GetImage(Images.BoostShieldRvIcon).gameObject.SetActive(false);
-        }
-        else
-        {
-            GetTextMesh(Texts.BoostShieldCountText).transform.parent.gameObject.SetActive(false);
-            GetImage(Images.BoostShieldRvIcon).gameObject.SetActive(true);
-        }
-
-        if (Managers.LocalData.GetBoostItemCount(Define.BoostType.HammerThrow) > 0)
-        {
-            GetTextMesh(Texts.BoostHammerCountText).transform.parent.gameObject.SetActive(true);
-            GetImage(Images.BoostHammerRvIcon).gameObject.SetActive(false);
-        }
-        else
-        {
-            GetTextMesh(Texts.BoostHammerCountText).transform.parent.gameObject.SetActive(false);
-            GetImage(Images.BoostHammerRvIcon).gameObject.SetActive(true);
-        }
+        GetImage(Images.BoostFireRvIcon).gameObject.SetActive(false);
+        GetImage(Images.BoostShieldRvIcon).gameObject.SetActive(false);
+        GetImage(Images.BoostHammerRvIcon).gameObject.SetActive(false);
     }
 
     public void TryStartTutorial(PlayerTutorialStep step)

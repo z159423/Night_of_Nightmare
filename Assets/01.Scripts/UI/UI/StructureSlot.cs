@@ -80,11 +80,11 @@ public class StructureSlot : UI_Base
         if (data.structureType == Define.StructureType.AutoTurret)
             GetTextMesh(Texts.DescText).text = Managers.Localize.GetDynamicText("global.str_auto_tower_desc");
         else
-            GetTextMesh(Texts.DescText).text = GetDesc();
+        GetTextMesh(Texts.DescText).text = GetDesc();
 
         SetIcon();
 
-        GetButton(Buttons.RVBtn).gameObject.SetActive(true);
+        GetButton(Buttons.RVBtn).gameObject.SetActive(false);
 
         if (Managers.Game.playerData.rvUpgradeCount.ContainsKey(data.structureType) && Managers.Game.playerData.rvUpgradeCount[data.structureType] <= data.rvUpgradeCount)
         {
@@ -142,21 +142,7 @@ public class StructureSlot : UI_Base
 
         if (rvUpgradeType != Define.StructureType.None && upgrade && data.rvOnlyStructure)
         {
-            GetButton(Buttons.RVBtn).gameObject.SetActive(true);
-            GetButton(Buttons.RVBtn).onClick.AddListener(() =>
-            {
-                // Managers.Ad.ShowRewardAd(() =>
-                // {
-                //     var structure = Managers.Game.BuildStructure(Managers.Game.playerData, rvUpgradeType, Managers.Game.selectedTile);
-
-                //     structure.UpgradeTo(level - 1);
-
-                //     if (thisStructure != null)
-                //         thisStructure.DestroyStructure();
-
-                //     exitAction?.Invoke();
-                // });
-            });
+            GetButton(Buttons.RVBtn).gameObject.SetActive(false);
         }
 
         GetButton(Buttons.Button).onClick.AddListener(() =>

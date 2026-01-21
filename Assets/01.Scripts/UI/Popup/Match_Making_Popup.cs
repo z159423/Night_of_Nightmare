@@ -55,6 +55,8 @@ public class Match_Making_Popup : UI_Popup
         GetImage(Images.RankImage).SetNativeSize();
         GetTextMesh(Texts.RankingPointText).text = Define.GetPlayerCurrentTier().ToString() + "<br>" + Managers.LocalData.PlayerRankingPoint.ToString();
 
+        Managers.Game.goldRvBonus = false;
+        Managers.Game.energyRvBonus = false;
         OnShowStartRv();
         OpenAnimation();
 
@@ -104,6 +106,8 @@ public class Match_Making_Popup : UI_Popup
         enemyBox = gameObject.FindRecursive("EenmyBoxUI").GetComponent<PlayerBoxUI>();
         playerBoxes = playerLayout.GetComponentsInChildren<PlayerBoxUI>(true);
 
+        GetButton(Buttons.RankModeRvBtn).gameObject.SetActive(false);
+
         this.SetListener(GameObserverType.Game.OnMatchedPlayerCharactor, () =>
         {
             // 모든 playerBoxes가 isFind == true인지 확인
@@ -145,26 +149,6 @@ public class Match_Making_Popup : UI_Popup
                     }
                 }
             }
-        });
-
-        GetButton(Buttons.RankModeRvBtn).AddButtonEvent(() =>
-        {
-            var popup = Managers.UI.ShowPopupUI<StartRv_Popup>();
-
-            popup.onShowRv = () =>
-            {
-                Managers.Game.goldRvBonus = false;
-                Managers.Game.energyRvBonus = false;
-
-                if (UnityEngine.Random.Range(0, 2) == 0)
-                    Managers.Game.energyRvBonus = true;
-                else
-                    Managers.Game.goldRvBonus = true;
-
-                GetButton(Buttons.RankModeRvBtn).gameObject.SetActive(false);
-
-                OnShowStartRv();
-            };
         });
 
         GetTextMesh(Texts.MatchingTimeText).text = Managers.Localize.GetDynamicText("global.str_matching", matchingTime.ToString("F1"));
@@ -244,13 +228,7 @@ public class Match_Making_Popup : UI_Popup
 
     private void OnShowStartRv()
     {
-        GetImage(Images.CoinRvImage).gameObject.SetActive(Managers.Game.goldRvBonus);
-        GetImage(Images.EnergyRvImage).gameObject.SetActive(Managers.Game.energyRvBonus);
-
-        if (Managers.Game.goldRvBonus)
-            Managers.UI.GenerateUIParticle(transform, GetImage(Images.CoinRvImage).transform, GetImage(Images.CoinRvImage).sprite, Vector3.one * 3);
-
-        if (Managers.Game.energyRvBonus)
-            Managers.UI.GenerateUIParticle(transform, GetImage(Images.EnergyRvImage).transform, GetImage(Images.EnergyRvImage).sprite, Vector3.one * 3);
+        GetImage(Images.CoinRvImage).gameObject.SetActive(false);
+        GetImage(Images.EnergyRvImage).gameObject.SetActive(false);
     }
 }

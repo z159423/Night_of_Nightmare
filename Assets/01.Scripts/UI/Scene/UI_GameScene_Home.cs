@@ -107,27 +107,18 @@ public class UI_GameScene_Home : UI_Scene
         });
 
         GetTextMesh(Texts.GemText).text = Managers.LocalData.PlayerGemCount.ToString();
-        GetTextMesh(Texts.TicketCount).text = Managers.LocalData.PlayerRvTicketCount.ToString();
 
         challengeLock.SetActive(Managers.LocalData.PlayerWinCount < 3);
 
         this.SetListener(GameObserverType.Game.Timer, () =>
         {
             UpdateUI();
-            SetRandomRvText();
-
         });
 
         GetImage(Images.RankImage).sprite = Managers.Resource.Load<Sprite>($"Tier/{Define.GetPlayerCurrentTier().ToString()}");
         GetImage(Images.RankImage).SetNativeSize();
 
-
-        this.SetListener(GameObserverType.Game.OnShowRandomReward, () =>
-        {
-            SetRandomRvText();
-        });
-
-        SetRandomRvText();
+        // random reward UI disabled
 
         void SetRandomRvText()
         {
@@ -174,7 +165,7 @@ public class UI_GameScene_Home : UI_Scene
             }
         }
 
-        GetImage(Images.RandomBoxReddot).gameObject.SetActive(!Managers.LocalData.IsOpenRandomBoxRv);
+        GetImage(Images.RandomBoxReddot).gameObject.SetActive(false);
 
         Managers.Tutorial.StartTutorial(GetButton(Buttons.RankModeBtn), PlayerTutorialStep.StartRankGame);
 
@@ -190,6 +181,10 @@ public class UI_GameScene_Home : UI_Scene
         Bind<Image>(typeof(Images));
 
         lowerMenu = gameObject.FindRecursive("LowerMenu");
+
+        GetButton(Buttons.RandomBoxRvBtn).gameObject.SetActive(false);
+        GetTextMesh(Texts.RandomBoxRvCountText).gameObject.SetActive(false);
+        GetTextMesh(Texts.TicketCount).gameObject.SetActive(false);
 
         GetButton(Buttons.ShopBtn).GetComponent<LowerBtn>().Init();
         GetButton(Buttons.CharacterBtn).GetComponent<LowerBtn>().Init();
@@ -301,11 +296,6 @@ public class UI_GameScene_Home : UI_Scene
             GetImage(Images.AbilityReddot).gameObject.SetActive(Managers.Ability.CanPurchaseAnyAbility());
         });
 
-        this.SetListener(GameObserverType.Game.OnChangeTicketCount, () =>
-        {
-            GetTextMesh(Texts.TicketCount).text = Managers.LocalData.PlayerRvTicketCount.ToString();
-        });
-
         GetButton(Buttons.GemBtn).AddButtonEvent(() =>
         {
             Managers.LocalData.PlayerGemCount += 1000;
@@ -350,14 +340,7 @@ public class UI_GameScene_Home : UI_Scene
         });
 
 
-        // GetButton(Buttons.RandomBoxRvBtn).gameObject.SetActive(ShouldShowRandomBoxRvBtn());
-
-        GetButton(Buttons.RandomBoxRvBtn).AddButtonEvent(() =>
-        {
-            var popup = Managers.UI.ShowPopupUI<RandomBoxRv_Popup>();
-
-            GetImage(Images.RandomBoxReddot).gameObject.SetActive(false);
-        });
+        // random reward popup disabled
     }
 
     void UpdateUI()
