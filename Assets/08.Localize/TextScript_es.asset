@@ -46,6 +46,970 @@ MonoBehaviour:
     m_Localized: "espa\xF1ol"
     m_Metadata:
       m_Items: []
+  - m_Id: 9781154177027
+    m_Localized: Mejora
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15216660432052224
+    m_Localized: Torreta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9823531126251520
+    m_Localized: Generador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15218835740712960
+    m_Localized: Cama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219586214944768
+    m_Localized: Puerta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15221875206021120
+    m_Localized: Mineral de cobre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177028
+    m_Localized: Torreta de semillas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177029
+    m_Localized: "Torreta de ma\xEDz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177030
+    m_Localized: Torre de leche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177031
+    m_Localized: Torreta de pan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177032
+    m_Localized: Torreta de horquilla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177033
+    m_Localized: Torreta de pala
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177034
+    m_Localized: Torreta de hoz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177035
+    m_Localized: Torreta de palanca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177036
+    m_Localized: Torreta de horca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177037
+    m_Localized: Torreta de maza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177038
+    m_Localized: Torreta de espadas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177039
+    m_Localized: Torreta de proa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177040
+    m_Localized: "Torreta de ca\xF1\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177041
+    m_Localized: Puerta Nvl.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177042
+    m_Localized: Puerta Lv.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177043
+    m_Localized: Puerta Lv.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177044
+    m_Localized: Puerta Lv.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177045
+    m_Localized: Puerta Lv.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177046
+    m_Localized: Puerta Lv.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177047
+    m_Localized: Puerta Nvl.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177048
+    m_Localized: Puerta Lv.8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177049
+    m_Localized: Puerta Lv.9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177050
+    m_Localized: Puerta Nvl.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177051
+    m_Localized: Puerta Nvl.11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177052
+    m_Localized: Puerta Nvl.12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177053
+    m_Localized: Puerta Nvl.13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177054
+    m_Localized: Cama Nvl.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177055
+    m_Localized: Cama Nvl.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177056
+    m_Localized: Cama Nvl.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177057
+    m_Localized: Cama nivel 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177058
+    m_Localized: Cama nivel 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177059
+    m_Localized: Cama Nvl.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177060
+    m_Localized: Cama Nvl.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177061
+    m_Localized: Cama Nvl.8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177062
+    m_Localized: Cama Nvl.9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177063
+    m_Localized: Cama Nvl.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177064
+    m_Localized: Dinamo nivel 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177065
+    m_Localized: Dinamo nivel 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177066
+    m_Localized: Dinamo nivel 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177067
+    m_Localized: Dinamo nivel 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177068
+    m_Localized: Dinamo nivel 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177069
+    m_Localized: Dinamo nivel 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177070
+    m_Localized: Dinamo nivel 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177071
+    m_Localized: Dinamo nivel 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177072
+    m_Localized: Dinamo nivel 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177073
+    m_Localized: Dinamo nivel 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177074
+    m_Localized: Mineral de cobre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177075
+    m_Localized: Mineral de plata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177076
+    m_Localized: Mineral de oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177077
+    m_Localized: Diamante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177078
+    m_Localized: "Producci\xF3n: @1 oro/s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177079
+    m_Localized: "Producci\xF3n: @1 energ\xEDa/s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177080
+    m_Localized: 'Ataque: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177081
+    m_Localized: 'Rango: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177082
+    m_Localized: 'Caballos de fuerza: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177083
+    m_Localized: "Mejora la puerta.<br>\xA1Solo se puede usar una vez!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177084
+    m_Localized: Ver anuncio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177085
+    m_Localized: 'Obligatorio: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177086
+    m_Localized: Vender
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177087
+    m_Localized: Destruye el edificio.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177088
+    m_Localized: "\xA1Nivel m\xE1ximo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177089
+    m_Localized: "\xA1Vete a la cama y acu\xE9state!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177090
+    m_Localized: Actualizar a @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177091
+    m_Localized: Construir @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177092
+    m_Localized: "L\xE1mpara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177093
+    m_Localized: "Usa una l\xE1mpara para construir una torreta aleatoria."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177094
+    m_Localized: "Estaci\xF3n de reparaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177095
+    m_Localized: Recupera el 2% de HP de la puerta cada segundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177096
+    m_Localized: Bloqueador de hechizos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177097
+    m_Localized: "30% de probabilidad de cancelar la habilidad enemiga<br>Tiempo
+      de recuperaci\xF3n: 30 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177098
+    m_Localized: "Escudo de energ\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177099
+    m_Localized: "Otorga invencibilidad durante 3 s cuando los puntos de vida de
+      la puerta son bajos<br>Tiempo de recuperaci\xF3n: 120 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177100
+    m_Localized: Cofre dorado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177101
+    m_Localized: La torreta gana oro por cada ataque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177102
+    m_Localized: Enfriador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177103
+    m_Localized: "Los enemigos que atacan la puerta tienen una velocidad de ataque
+      un 20% m\xE1s lenta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177104
+    m_Localized: Trampa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177105
+    m_Localized: "Atrapa al enemigo durante 2 s si sus HP son del 20 % o menos<br>Tiempo
+      de reutilizaci\xF3n: 120 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177106
+    m_Localized: Arbusto espinoso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177107
+    m_Localized: "Inflige un 1 % de HP m\xE1ximo por segundo a los enemigos que atacan
+      la puerta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177108
+    m_Localized: Guillotina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177109
+    m_Localized: "Inflige un 10 % de HP m\xE1ximo<br>si HP es del 20 % o menos Tiempo
+      de reutilizaci\xF3n: 120 s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177110
+    m_Localized: Telescopio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177111
+    m_Localized: Aumenta el alcance de ataque de la torreta en un 20 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177112
+    m_Localized: "Antena de sat\xE9lite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177113
+    m_Localized: Aumenta la velocidad de ataque de la torreta en un 50%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177114
+    m_Localized: Impulsor de torreta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177115
+    m_Localized: "Los enemigos m\xE1s cercanos aumentan la velocidad de disparo de
+      la torreta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177116
+    m_Localized: Rana dorada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177117
+    m_Localized: Gana @1 de oro cada vez que te comas una mosca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177118
+    m_Localized: Hacha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177119
+    m_Localized: Hacha dorada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177120
+    m_Localized: "Lanza un hacha que inflige @2% de los HP m\xE1ximos si los HP del
+      enemigo son \u2264 @1%<br>(Rango infinito)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177121
+    m_Localized: Espejo de plata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177122
+    m_Localized: Espejo dorado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177123
+    m_Localized: "Inflige un da\xF1o del 1 % del HP m\xE1ximo por segundo (rango
+      infinito)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177124
+    m_Localized: Maceta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177125
+    m_Localized: Maceta de flores exuberantes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177126
+    m_Localized: Gana @1 de oro cada vez que la puerta sea atacada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177127
+    m_Localized: "Torreta autom\xE1tica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177128
+    m_Localized: Torreta dorada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177129
+    m_Localized: Gana oro en cada ataque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177130
+    m_Localized: Oveja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177131
+    m_Localized: "Genera oro cada segundo.<br>M\xE1s oro cuando mueren aliados."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177132
+    m_Localized: COMERCIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177133
+    m_Localized: Personaje
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177134
+    m_Localized: Hogar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177135
+    m_Localized: AUMENTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177136
+    m_Localized: "Maestr\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177137
+    m_Localized: Modo de rango
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177138
+    m_Localized: "Modo desaf\xEDo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177139
+    m_Localized: Iniciar partido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177140
+    m_Localized: Coincidencia... @1 segundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177141
+    m_Localized: Encontrando jugador...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177142
+    m_Localized: "\xA1Toca para comenzar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177143
+    m_Localized: "\xA1Partido completo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177144
+    m_Localized: Ganar recompensa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177145
+    m_Localized: Fracaso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177146
+    m_Localized: "Acu\xE9state en la cama"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177147
+    m_Localized: Comprar cama nivel 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177148
+    m_Localized: Llegar al nivel 2 de la puerta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177149
+    m_Localized: Comprar cama nivel 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177150
+    m_Localized: Comprar cama nivel 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177151
+    m_Localized: Comprar @1/2 Torretas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177152
+    m_Localized: Comprar cama nivel 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177153
+    m_Localized: Comprar @1/2 Dynamo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177154
+    m_Localized: Comprar cama nivel 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177155
+    m_Localized: Comprar Torreta Nvl.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177156
+    m_Localized: Construir mineral de cobre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177157
+    m_Localized: "\xA1Has completado el tutorial!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107414622208
+    m_Localized: "Acu\xE9state en la cama"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731072
+    m_Localized: Construir @2/@3 @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731073
+    m_Localized: Construir @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177158
+    m_Localized: "La pesadilla se hace m\xE1s fuerte..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177159
+    m_Localized: "La pesadilla est\xE1 excitada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177160
+    m_Localized: "\xA1La pesadilla est\xE1 furiosa!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177161
+    m_Localized: Agricultor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177162
+    m_Localized: Reparador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177163
+    m_Localized: "Chica de la l\xE1mpara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177164
+    m_Localized: Minero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177165
+    m_Localized: "Cient\xEDfico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177166
+    m_Localized: Cocinero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177167
+    m_Localized: Instala 2 torretas gratis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177168
+    m_Localized: "Instalar 1 estaci\xF3n de reparaci\xF3n gratis"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177169
+    m_Localized: "Instalar 4 l\xE1mparas gratis"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177170
+    m_Localized: 20% de descuento en todos los minerales
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177171
+    m_Localized: "40% de descuento en todos los generadores<br>Empieza con 10 de
+      energ\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177172
+    m_Localized: Velocidad de ataque de todas las torretas +15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177173
+    m_Localized: Compra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177174
+    m_Localized: Seleccionar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177175
+    m_Localized: Seleccionado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177176
+    m_Localized: REPARAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177177
+    m_Localized: Gratis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177178
+    m_Localized: SALIDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177179
+    m_Localized: "\xBFQuieres rendirte y abandonar el juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177180
+    m_Localized: Reclamar x@1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177181
+    m_Localized: Afirmar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177182
+    m_Localized: "Actualizaci\xF3n pr\xF3ximamente"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177183
+    m_Localized: "T\xDA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177184
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177185
+    m_Localized: 'Propiedad de: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177186
+    m_Localized: "Sin l\xE1mpara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177187
+    m_Localized: "M\xE1ximo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177188
+    m_Localized: '*Risas espeluznantes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177189
+    m_Localized: '*Ataque de polvo de polilla'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177190
+    m_Localized: "Tabla de clasificaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177191
+    m_Localized: "Necesario para construir una l\xE1mpara"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177192
+    m_Localized: Lanzamiento de martillo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177193
+    m_Localized: "Aturde al enemigo durante<br>@1 segundo y causa @2%<br>de HP m\xE1ximo
+      como da\xF1o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177194
+    m_Localized: "Santa Protecci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177195
+    m_Localized: Hace que la puerta sea invencible<br>durante 1 segundo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177196
+    m_Localized: Sobrecalentar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177197
+    m_Localized: La velocidad de ataque de la torreta se duplica durante 1 segundo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177198
+    m_Localized: Noche a la 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177199
+    m_Localized: Top @1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177200
+    m_Localized: Base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177201
+    m_Localized: Mineral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177202
+    m_Localized: Guardia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177203
+    m_Localized: Trampa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177204
+    m_Localized: Pulir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177205
+    m_Localized: Eliminar ticket de anuncios
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177206
+    m_Localized: Joya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177207
+    m_Localized: Paquete de refuerzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177208
+    m_Localized: "Se desbloquea despu\xE9s de @1 victoria en el modo de rango"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264308215808
+    m_Localized: Idioma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518976
+    m_Localized: "Configuraci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518977
+    m_Localized: Restaurar compra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26769077342035968
+    m_Localized: "La tienda se est\xE1 cargando. Int\xE9ntalo de nuevo m\xE1s tarde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36309656806072320
+    m_Localized: "Pr\xF3xima recompensa en: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36332500168450048
+    m_Localized: Disponible para reclamar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838760452096
+    m_Localized: "Puedes reclamar tu recompensa por asistencia. \xA1Inicia sesi\xF3n
+      ahora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589440
+    m_Localized: 'Hasta reiniciar: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589441
+    m_Localized: "Hasta la pr\xF3xima recompensa: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589442
+    m_Localized: "\xA1Has reclamado todas las recompensas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37780864751869952
+    m_Localized: Asistencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186609254400
+    m_Localized: "Recompensa en l\xEDnea"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391744
+    m_Localized: Capacidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391745
+    m_Localized: El poder de ataque de la torreta aumenta en un @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391746
+    m_Localized: Los HP de la puerta aumentan en un @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391747
+    m_Localized: El alcance de ataque de la torreta aumenta en un @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391748
+    m_Localized: "La probabilidad de golpe cr\xEDtico de la torreta aumenta en un
+      @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391749
+    m_Localized: "El da\xF1o cr\xEDtico de la torreta aumenta en un @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391750
+    m_Localized: La velocidad de ataque de la torreta aumenta en un @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391751
+    m_Localized: "La producci\xF3n de oro en yacimientos aumenta en @1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391752
+    m_Localized: "La capacidad de reparaci\xF3n de la puerta aumenta en un 1 % seg\xFAn
+      los HP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391753
+    m_Localized: "La capacidad de la estaci\xF3n de reparaci\xF3n aumenta en un 1
+      % seg\xFAn los HP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391754
+    m_Localized: "La producci\xF3n de energ\xEDa del generador aumenta en @1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391755
+    m_Localized: La probabilidad de doble ataque de la torre aumenta en un @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40160811676049408
+    m_Localized: Propiedad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40328723019833344
+    m_Localized: Noche de pesadilla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40348539273322496
+    m_Localized: 'Reclamaciones restantes: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705138491392
+    m_Localized: Mira un anuncio para recibir 50 gemas y 1 potenciador aleatorio.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705184628736
+    m_Localized: "Gana 100 de oro o energ\xEDa al comienzo del juego."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231047860224
+    m_Localized: Puedes reparar la puerta para restaurar sus HP.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803264
+    m_Localized: Sobrecalienta la torreta por un tiempo, aumentando su velocidad
+      de ataque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803265
+    m_Localized: Hace que la puerta sea invencible durante un tiempo determinado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803266
+    m_Localized: "Lanza un martillo para aturdir a los enemigos y causar da\xF1o."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716072067072
+    m_Localized: "*Se puede obtener al completar la Noche 10 del Modo Desaf\xEDo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220096
+    m_Localized: '*Se desbloquea al alcanzar el Diamante 4 (2400) en el modo Rango.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716118204417
+    m_Localized: "*Se obtiene completando el inicio de sesi\xF3n del d\xEDa 2."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220097
+    m_Localized: "*Se obtiene completando el inicio de sesi\xF3n del d\xEDa 7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521555472384
+    m_Localized: Usar Target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521559666688
+    m_Localized: Ver anuncio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344381321216
+    m_Localized: No puedes comprarlo porque no has alcanzado el rango.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344414875648
+    m_Localized: No hay suficiente mermelada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486656
+    m_Localized: "\xBFQuieres salir del juego?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486657
+    m_Localized: Juego de salida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486658
+    m_Localized: "S\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486659
+    m_Localized: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260928
+    m_Localized: "Resoluci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260929
+    m_Localized: Modo ventana
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

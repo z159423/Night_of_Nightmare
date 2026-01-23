@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 0190e96ec565cad439f7a7f0a71889d0
   m_currentHash:
     serializedVersion: 2
-    Hash: cbf286312de9e85d6288cabeb4236cb0
+    Hash: 00000000000000000000000000000000
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_BundleLocalCatalog: 0
@@ -47,15 +47,21 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4fa69dd0bf93b7b4486721925a0f73ab, type: 2}
   - {fileID: 11400000, guid: 1d96d4ba2ffde5f43b43acb8fffd5e92, type: 2}
   - {fileID: 11400000, guid: fcb409e21529dce4d8b2eefbc0683309, type: 2}
+  - {fileID: 11400000, guid: 405634a2d92914242983ac12e8db982d, type: 2}
   - {fileID: 11400000, guid: 3a283fb3226996744b700952e8453fab, type: 2}
   - {fileID: 11400000, guid: 625fb14e3710da54fa044e198f7c3ac3, type: 2}
+  - {fileID: 11400000, guid: a1a74a83bf6358647937858c20fef9b3, type: 2}
   - {fileID: 11400000, guid: 3721d314a83aad84f80ace37d1364593, type: 2}
   - {fileID: 11400000, guid: 00c548267d6af814c934df5f1601389d, type: 2}
   - {fileID: 11400000, guid: bbce51ac1fd9d39469ab7396022158d0, type: 2}
   - {fileID: 11400000, guid: 3f53c9b091174454b89d845b4953d4fb, type: 2}
+  - {fileID: 11400000, guid: 36d179311a51545468f989f4bd90a567, type: 2}
+  - {fileID: 11400000, guid: 8044fa7145ecd514cbcfe3bff49129cb, type: 2}
   - {fileID: 11400000, guid: ffe21a02f8551894cba0e732edcf737a, type: 2}
+  - {fileID: 11400000, guid: 59a6d0e7dc2f2fc4692a159cba059358, type: 2}
   - {fileID: 11400000, guid: 6722dd7e9c268ef4ca510886a1e90eb2, type: 2}
   - {fileID: 11400000, guid: 3acf994753fc754499a80f319120ca82, type: 2}
+  - {fileID: 11400000, guid: 398b2ad64797c5d40ba5d2513f656b88, type: 2}
   - {fileID: 11400000, guid: 549143351cab6484c99ada200a6be070, type: 2}
   - {fileID: 11400000, guid: a9c5d29524969e147911cccd6bf21e26, type: 2}
   - {fileID: 11400000, guid: 77b850bc64eda2f43890355249ada9b7, type: 2}
@@ -111,6 +117,12 @@ MonoBehaviour:
     - Locale-zh-hans
     - Locale-zh-hant
     - Locale-es
+    - Locale-fr
+    - Locale-it
+    - Locale-pt-BR
+    - Locale-pt
+    - Locale-ru
+    - Locale-tr
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 635834fb6a717ea439716616088969b5, type: 2}

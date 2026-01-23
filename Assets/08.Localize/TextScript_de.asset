@@ -46,6 +46,976 @@ MonoBehaviour:
     m_Localized: "espa\xF1ol"
     m_Metadata:
       m_Items: []
+  - m_Id: 9781154177027
+    m_Localized: Upgrade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15216660432052224
+    m_Localized: "Gesch\xFCtzturm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9823531126251520
+    m_Localized: Generator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15218835740712960
+    m_Localized: Bett
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219586214944768
+    m_Localized: "T\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15221875206021120
+    m_Localized: Kupfererz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177028
+    m_Localized: Saatgutturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177029
+    m_Localized: Maisturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177030
+    m_Localized: Milchturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177031
+    m_Localized: Brotturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177032
+    m_Localized: Gabelturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177033
+    m_Localized: Schaufelturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177034
+    m_Localized: Sichelturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177035
+    m_Localized: Hebelturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177036
+    m_Localized: Mistgabelturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177037
+    m_Localized: Streitkolben-Turm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177038
+    m_Localized: Schwertturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177039
+    m_Localized: Bugturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177040
+    m_Localized: "Gesch\xFCtzturm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177041
+    m_Localized: "T\xFCr Ebene 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177042
+    m_Localized: "T\xFCr Ebene 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177043
+    m_Localized: "T\xFCr Ebene 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177044
+    m_Localized: "T\xFCr Ebene 4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177045
+    m_Localized: "T\xFCr Ebene 5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177046
+    m_Localized: "T\xFCr Ebene 6"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177047
+    m_Localized: "T\xFCr Ebene 7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177048
+    m_Localized: "T\xFCr Ebene 8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177049
+    m_Localized: "T\xFCr Ebene 9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177050
+    m_Localized: "T\xFCr Ebene 10"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177051
+    m_Localized: "T\xFCr Ebene 11"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177052
+    m_Localized: "T\xFCr Ebene 12"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177053
+    m_Localized: "T\xFCr Ebene 13"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177054
+    m_Localized: Bett Ebene 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177055
+    m_Localized: Bett Ebene 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177056
+    m_Localized: Bett Lv.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177057
+    m_Localized: Bett Lv.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177058
+    m_Localized: Bett Lv.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177059
+    m_Localized: Bett Lv.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177060
+    m_Localized: Bett Lv.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177061
+    m_Localized: Bett Lv.8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177062
+    m_Localized: Bett Lv.9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177063
+    m_Localized: Bett Lv.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177064
+    m_Localized: Dynamo Stufe 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177065
+    m_Localized: Dynamo Stufe 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177066
+    m_Localized: Dynamo Stufe 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177067
+    m_Localized: Dynamo Stufe 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177068
+    m_Localized: Dynamo Stufe 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177069
+    m_Localized: Dynamo Stufe 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177070
+    m_Localized: Dynamo Stufe 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177071
+    m_Localized: Dynamo Stufe 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177072
+    m_Localized: Dynamo Stufe 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177073
+    m_Localized: Dynamo Stufe 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177074
+    m_Localized: Kupfererz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177075
+    m_Localized: Silbererz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177076
+    m_Localized: Golderz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177077
+    m_Localized: Diamant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177078
+    m_Localized: 'Produktion: @1 Gold/s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177079
+    m_Localized: 'Produktion: @1 Energie/s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177080
+    m_Localized: 'Angriff: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177081
+    m_Localized: 'Reichweite: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177082
+    m_Localized: 'HP: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177083
+    m_Localized: "Verbessert die T\xFCr.<br>Kann nur einmal verwendet werden!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177084
+    m_Localized: Werbung ansehen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177085
+    m_Localized: 'Erforderlich: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177086
+    m_Localized: Verkaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177087
+    m_Localized: "Zerst\xF6rt das Geb\xE4ude."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177088
+    m_Localized: Maximales Level!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177089
+    m_Localized: Geh ins Bett und leg dich hin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177090
+    m_Localized: Upgrade auf @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177091
+    m_Localized: Build @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177092
+    m_Localized: Lampe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177093
+    m_Localized: "Benutze eine Lampe, um einen zuf\xE4lligen Gesch\xFCtzturm zu bauen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177094
+    m_Localized: Reparaturwerkstatt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177095
+    m_Localized: "Stellt jede Sekunde 2 % der T\xFCrleistung wieder her."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177096
+    m_Localized: Zauberblocker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177097
+    m_Localized: "30 % Chance, eine gegnerische F\xE4higkeit zu unterbrechen<br>Abklingzeit:
+      30 Sek."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177098
+    m_Localized: Energieschild
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177099
+    m_Localized: "Gew\xE4hrt 3 Sekunden lang Unverwundbarkeit, wenn die T\xFCr nur
+      noch wenige HP hat.<br>Abklingzeit: 120 Sekunden"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177100
+    m_Localized: Goldene Truhe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177101
+    m_Localized: "Der Turm erh\xE4lt Gold pro Angriff"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177102
+    m_Localized: "K\xFChler"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177103
+    m_Localized: "Gegner, die die T\xFCr angreifen, haben eine um 20 % geringere
+      Angriffsgeschwindigkeit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177104
+    m_Localized: Fangen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177105
+    m_Localized: 'Fesselt den Gegner 2 Sekunden lang, wenn seine LP bei 20 % oder
+      weniger liegen.<br>Abklingzeit: 120 Sekunden'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177106
+    m_Localized: Dornenbusch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177107
+    m_Localized: "F\xFCgt Gegnern, die die T\xFCr angreifen, 1 % ihrer maximalen
+      HP pro Sekunde zu."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177108
+    m_Localized: Guillotine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177109
+    m_Localized: 'Verursacht 10 % des maximalen HP-Werts, wenn die HP bei 20 % oder
+      weniger liegen. Abklingzeit: 120 Sekunden'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177110
+    m_Localized: Teleskop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177111
+    m_Localized: "Erh\xF6ht die Angriffsreichweite des Gesch\xFCtzturms um 20 %"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177112
+    m_Localized: Satellitenantenne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177113
+    m_Localized: "Erh\xF6ht die Angriffsgeschwindigkeit des Gesch\xFCtzturms um 50
+      %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177114
+    m_Localized: "Gesch\xFCtzturm-Booster"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177115
+    m_Localized: "N\xE4here Feinde erh\xF6hen die Feuerrate des Gesch\xFCtzturms."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177116
+    m_Localized: Goldfrosch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177117
+    m_Localized: Erhalte jedes Mal 1 Gold, wenn eine Fliege gefressen wird.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177118
+    m_Localized: Axt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177119
+    m_Localized: Golden Axe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177120
+    m_Localized: "Wirft eine Axt, die 2 % des maximalen HP-Werts des Gegners abzieht,
+      wenn dessen HP \u2264 1 % sind.<br>(Unendliche Reichweite)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177121
+    m_Localized: Silberner Spiegel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177122
+    m_Localized: Goldener Spiegel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177123
+    m_Localized: "Verursacht Schaden in H\xF6he von 1 % der maximalen HP pro Sekunde<br>(Unendliche
+      Reichweite)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177124
+    m_Localized: Blumentopf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177125
+    m_Localized: "\xDCppiger Blumentopf"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177126
+    m_Localized: "Erhalte jedes Mal 1 Gold, wenn die T\xFCr angegriffen wird."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177127
+    m_Localized: "Automatischer Gesch\xFCtzturm"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177128
+    m_Localized: Goldener Turm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177129
+    m_Localized: Erhalte Gold bei jedem Angriff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177130
+    m_Localized: Schaf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177131
+    m_Localized: "Erzeugt jede Sekunde Gold.<br>Mehr Gold, wenn Verb\xFCndete sterben."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177132
+    m_Localized: "GESCH\xC4FT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177133
+    m_Localized: Charakter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177134
+    m_Localized: Heim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177135
+    m_Localized: SCHUB
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177136
+    m_Localized: Meisterschaft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177137
+    m_Localized: Rangmodus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177138
+    m_Localized: Herausforderungsmodus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177139
+    m_Localized: Spiel starten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177140
+    m_Localized: Matching... @1sec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177141
+    m_Localized: Spielersuche...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177142
+    m_Localized: Zum Starten antippen!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177143
+    m_Localized: Spiel beendet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177144
+    m_Localized: Gewinne eine Belohnung!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177145
+    m_Localized: Verlust
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177146
+    m_Localized: Leg dich aufs Bett
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177147
+    m_Localized: Bett Stufe 2 kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177148
+    m_Localized: "Erreichen Sie T\xFCrebene 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177149
+    m_Localized: Bett Stufe 3 kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177150
+    m_Localized: Bett Stufe 4 kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177151
+    m_Localized: "Kaufen Sie @1/2 Gesch\xFCtzt\xFCrme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177152
+    m_Localized: Bett Stufe 5 kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177153
+    m_Localized: Kaufen Sie @1/2 Dynamo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177154
+    m_Localized: Bett Stufe 7 kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177155
+    m_Localized: "Kaufe Gesch\xFCtzturm Stufe 5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177156
+    m_Localized: Kupfererz abbauen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177157
+    m_Localized: Sie haben das Tutorial abgeschlossen!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107414622208
+    m_Localized: Leg dich aufs Bett
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731072
+    m_Localized: Build @2/@3 @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731073
+    m_Localized: Build @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177158
+    m_Localized: Der Albtraum wird immer schlimmer...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177159
+    m_Localized: Der Albtraum ist aufgeregt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177160
+    m_Localized: "Der Albtraum ist au\xDFer sich!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177161
+    m_Localized: Bauer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177162
+    m_Localized: Handwerker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177163
+    m_Localized: "Lampenm\xE4dchen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177164
+    m_Localized: Bergmann
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177165
+    m_Localized: Wissenschaftler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177166
+    m_Localized: "K\xFCchenchef"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177167
+    m_Localized: "Installiere 2 Gesch\xFCtzt\xFCrme kostenlos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177168
+    m_Localized: Installieren Sie 1 Reparaturstation<br>kostenlos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177169
+    m_Localized: Installieren Sie 4 Lampen<br>kostenlos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177170
+    m_Localized: 20 % Rabatt auf alle Mineralien
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177171
+    m_Localized: 40 % Rabatt auf alle Generatoren<br>Starten Sie mit 10 Energie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177172
+    m_Localized: "Angriffsgeschwindigkeit aller Gesch\xFCtzt\xFCrme +15 %"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177173
+    m_Localized: Kaufen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177174
+    m_Localized: "W\xE4hlen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177175
+    m_Localized: "Ausgew\xE4hlt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177176
+    m_Localized: REPARIEREN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177177
+    m_Localized: Frei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177178
+    m_Localized: AUSFAHRT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177179
+    m_Localized: "M\xF6chtest du aufgeben<br>und das Spiel verlassen?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177180
+    m_Localized: Anspruch x@1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177181
+    m_Localized: Beanspruchen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177182
+    m_Localized: "Update folgt in K\xFCrze"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177183
+    m_Localized: DU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177184
+    m_Localized: Weitermachen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177185
+    m_Localized: 'Besitz: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177186
+    m_Localized: Keine Lampe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177187
+    m_Localized: Max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177188
+    m_Localized: '*Unheimliches Lachen'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177189
+    m_Localized: '*Mottenpulverangriff'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177190
+    m_Localized: Rangliste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177191
+    m_Localized: Erforderlich zum Bau einer Lampe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177192
+    m_Localized: Hammerwurf
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177193
+    m_Localized: "Bet\xE4ubt den Gegner f\xFCr<br>@1 Sekunde und verursacht @2% <br>s
+      maximaler HP Schaden."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177194
+    m_Localized: Heiliger Schutz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177195
+    m_Localized: "Macht die T\xFCr f\xFCr 1 Sekunde unverwundbar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177196
+    m_Localized: "\xDCberhitzen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177197
+    m_Localized: "Die Angriffsgeschwindigkeit des Gesch\xFCtzturms wird f\xFCr 1
+      Sekunde verdoppelt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177198
+    m_Localized: Nacht @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177199
+    m_Localized: Top 1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177200
+    m_Localized: Base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177201
+    m_Localized: Erz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177202
+    m_Localized: Bewachen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177203
+    m_Localized: Fangen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177204
+    m_Localized: Polieren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177205
+    m_Localized: Ticket zum Entfernen von Werbung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177206
+    m_Localized: Juwel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177207
+    m_Localized: Boost-Pack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177208
+    m_Localized: Wird nach einem Sieg im Ranglistenmodus freigeschaltet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264308215808
+    m_Localized: Sprache
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518976
+    m_Localized: Einstellung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518977
+    m_Localized: Kauf wiederherstellen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26769077342035968
+    m_Localized: Der Shop wird geladen. Bitte versuchen Sie es in einem Moment erneut.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36309656806072320
+    m_Localized: "N\xE4chste Belohnung in: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36332500168450048
+    m_Localized: "Verf\xFCgbar zum Beanspruchen"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838760452096
+    m_Localized: "Sie k\xF6nnen Ihre Anwesenheitspr\xE4mie einl\xF6sen. Jetzt einloggen!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589440
+    m_Localized: "Bis zum Zur\xFCcksetzen: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589441
+    m_Localized: "Bis zur n\xE4chsten Belohnung: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589442
+    m_Localized: "Sie haben alle Pr\xE4mien erhalten!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37780864751869952
+    m_Localized: Teilnahme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186609254400
+    m_Localized: "Online-Pr\xE4mie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391744
+    m_Localized: "F\xE4higkeit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391745
+    m_Localized: "Die Angriffskraft des Gesch\xFCtzturms erh\xF6ht sich um @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391746
+    m_Localized: "Gate HP erh\xF6ht sich um @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391747
+    m_Localized: "Die Angriffsreichweite des Gesch\xFCtzturms erh\xF6ht sich um @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391748
+    m_Localized: "Die Chance auf einen kritischen Treffer des Gesch\xFCtzturms erh\xF6ht
+      sich um 1 %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391749
+    m_Localized: "Der kritische Schaden des Gesch\xFCtzturms erh\xF6ht sich um 1
+      %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391750
+    m_Localized: "Die Angriffsgeschwindigkeit des Gesch\xFCtzturms erh\xF6ht sich
+      um @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391751
+    m_Localized: Die Goldproduktion im Lager steigt um 1.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391752
+    m_Localized: "Die F\xE4higkeit zur Torreparatur erh\xF6ht sich um @1% basierend
+      auf den HP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391753
+    m_Localized: "Die Reparaturstationskapazit\xE4t erh\xF6ht sich um @1% basierend
+      auf den HP."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391754
+    m_Localized: "Die Energieproduktion des Generators erh\xF6ht sich um @1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391755
+    m_Localized: "Die Chance auf einen Doppelangriff des Turms erh\xF6ht sich um
+      @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40160811676049408
+    m_Localized: Im Besitz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40328723019833344
+    m_Localized: Nacht des Albtraums
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40348539273322496
+    m_Localized: "Verbleibende Anspr\xFCche: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705138491392
+    m_Localized: "Schau dir eine Werbung an, um 50 Juwelen und 1 zuf\xE4lligen Boost
+      zu erhalten."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705184628736
+    m_Localized: Erhalte zu Beginn des Spiels 100 Gold oder Energie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231047860224
+    m_Localized: "Sie k\xF6nnen das Tor reparieren, um seine HP wiederherzustellen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803264
+    m_Localized: "\xDCberhitzt den Gesch\xFCtzturm f\xFCr kurze Zeit, wodurch sich
+      seine Angriffsgeschwindigkeit erh\xF6ht."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803265
+    m_Localized: "Macht das Tor f\xFCr eine bestimmte Dauer unverwundbar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803266
+    m_Localized: "Wirft einen Hammer, um Feinde zu bet\xE4uben und Schaden zu verursachen."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716072067072
+    m_Localized: "*Erh\xE4ltlich durch Abschlie\xDFen der Herausforderungsmodus-Nacht
+      10."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220096
+    m_Localized: '*Wird freigeschaltet, sobald man im Ranglistenmodus Diamant 4 (2400)
+      erreicht.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716118204417
+    m_Localized: "*Erh\xE4ltlich durch das Einloggen an Tag 2."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220097
+    m_Localized: "*Erh\xE4ltlich durch das Einloggen an Tag 7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521555472384
+    m_Localized: Ziel verwenden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521559666688
+    m_Localized: Werbung ansehen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344381321216
+    m_Localized: "Sie k\xF6nnen es nicht kaufen, da Sie den entsprechenden Rang noch
+      nicht erreicht haben."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344414875648
+    m_Localized: Es ist nicht genug Marmelade da.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486656
+    m_Localized: "M\xF6chtest du das Spiel beenden?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486657
+    m_Localized: Spiel beenden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486658
+    m_Localized: Ja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486659
+    m_Localized: NEIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260928
+    m_Localized: "Aufl\xF6sung"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260929
+    m_Localized: Fenstermodus
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

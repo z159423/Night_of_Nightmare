@@ -1,0 +1,1017 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: TextScript_fr
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: cc1218b9f41eafd4cba5907c35c21c4a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9781141594112
+    m_Localized: "\uD55C\uAD6D\uC5B4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982720
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982721
+    m_Localized: "\u65E5\u672C\u8A9E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982722
+    m_Localized: "\u7B80\u4F53\u4E2D\u6587"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177024
+    m_Localized: "\u7E41\u9AD4\u4E2D\u6587"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177025
+    m_Localized: Deutsch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177026
+    m_Localized: "espa\xF1ol"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177027
+    m_Localized: "Mise \xE0 niveau"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15216660432052224
+    m_Localized: Tourelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9823531126251520
+    m_Localized: "G\xE9n\xE9rateur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15218835740712960
+    m_Localized: Lit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219586214944768
+    m_Localized: Porte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15221875206021120
+    m_Localized: minerai de cuivre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177028
+    m_Localized: "Tourelle \xE0 graines"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177029
+    m_Localized: "Tourelle \xE0 ma\xEFs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177030
+    m_Localized: "Tourelle \xE0 lait"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177031
+    m_Localized: "Tourelle \xE0 pain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177032
+    m_Localized: "Tourelle \xE0 fourche"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177033
+    m_Localized: Tourelle de pelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177034
+    m_Localized: Tourelle en forme de faucille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177035
+    m_Localized: "Tourelle \xE0 levier"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177036
+    m_Localized: "Tourelle \xE0 fourche"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177037
+    m_Localized: Tourelle de masse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177038
+    m_Localized: "Tourelle d'\xE9p\xE9e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177039
+    m_Localized: Tourelle avant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177040
+    m_Localized: Tourelle de canon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177041
+    m_Localized: Porte niveau 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177042
+    m_Localized: Porte niveau 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177043
+    m_Localized: Porte niveau 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177044
+    m_Localized: Porte niveau 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177045
+    m_Localized: Porte niveau 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177046
+    m_Localized: Porte niveau 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177047
+    m_Localized: Porte niveau 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177048
+    m_Localized: Porte niveau 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177049
+    m_Localized: Porte niveau 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177050
+    m_Localized: Porte niveau 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177051
+    m_Localized: Porte niveau 11
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177052
+    m_Localized: Porte niveau 12
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177053
+    m_Localized: Porte niveau 13
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177054
+    m_Localized: Lit niveau 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177055
+    m_Localized: Lit niveau 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177056
+    m_Localized: Lit niveau 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177057
+    m_Localized: Lit niveau 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177058
+    m_Localized: Lit niveau 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177059
+    m_Localized: Lit niveau 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177060
+    m_Localized: Lit niveau 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177061
+    m_Localized: Lit niveau 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177062
+    m_Localized: Lit niveau 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177063
+    m_Localized: Lit niveau 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177064
+    m_Localized: Dynamo Niv.1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177065
+    m_Localized: Dynamo Niv.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177066
+    m_Localized: Dynamo Niv.3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177067
+    m_Localized: Dynamo Niv.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177068
+    m_Localized: Dynamo Niv.5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177069
+    m_Localized: Dynamo Niv.6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177070
+    m_Localized: Dynamo Niv.7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177071
+    m_Localized: Dynamo Niv.8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177072
+    m_Localized: Dynamo Niv.9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177073
+    m_Localized: Dynamo Niv.10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177074
+    m_Localized: minerai de cuivre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177075
+    m_Localized: minerai d'argent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177076
+    m_Localized: minerai d'or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177077
+    m_Localized: Diamant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177078
+    m_Localized: 'Production : @1 or/s'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177079
+    m_Localized: "Production : @1 \xE9nergie/s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177080
+    m_Localized: 'Attaque : @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177081
+    m_Localized: "Port\xE9e : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177082
+    m_Localized: 'HP : @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177083
+    m_Localized: "Am\xE9liore la porte.<br>Utilisable une seule fois\_!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177084
+    m_Localized: "Regardez la publicit\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177085
+    m_Localized: 'Obligatoire : @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177086
+    m_Localized: Vendre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177087
+    m_Localized: "D\xE9truit le b\xE2timent."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177088
+    m_Localized: Niveau maximum !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177089
+    m_Localized: Va te coucher et allonge-toi !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177090
+    m_Localized: "Passez \xE0 @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177091
+    m_Localized: Construire @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177092
+    m_Localized: Lampe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177093
+    m_Localized: "Utilisez une lampe pour construire une tourelle al\xE9atoire"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177094
+    m_Localized: "Station de r\xE9paration"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177095
+    m_Localized: "R\xE9cup\xE8re 2 % des PV de la porte chaque seconde"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177096
+    m_Localized: Bloqueur de sorts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177097
+    m_Localized: "30 % de chances d'annuler la comp\xE9tence ennemie<br>Temps de
+      recharge\_: 30\_s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177098
+    m_Localized: "Bouclier \xE9nerg\xE9tique"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177099
+    m_Localized: "Conf\xE8re l'invincibilit\xE9 pendant 3 secondes lorsque les PV
+      de la porte sont faibles.<br>Temps de recharge\_: 120 secondes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177100
+    m_Localized: Coffre d'or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177101
+    m_Localized: La tourelle gagne de l'or par attaque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177102
+    m_Localized: "Glaci\xE8re"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177103
+    m_Localized: "Les ennemis qui attaquent la porte ont une vitesse d'attaque r\xE9duite
+      de 20 %."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177104
+    m_Localized: "Pi\xE8ge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177105
+    m_Localized: "Immobilise l'ennemi pendant 2 secondes si ses PV sont inf\xE9rieurs
+      ou \xE9gaux \xE0 20 %.<br>Temps de recharge\_: 120 secondes"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177106
+    m_Localized: "buisson \xE9pineux"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177107
+    m_Localized: Inflige 1 % des PV max/s aux ennemis qui attaquent la porte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177108
+    m_Localized: Guillotine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177109
+    m_Localized: "Inflige 10 % des PV max si les PV sont inf\xE9rieurs ou \xE9gaux
+      \xE0 20 %. Temps de recharge\_: 120\_s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177110
+    m_Localized: "T\xE9lescope"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177111
+    m_Localized: "Augmente la port\xE9e d'attaque des tourelles de 20 %"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177112
+    m_Localized: Antenne satellite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177113
+    m_Localized: Augmente la vitesse d'attaque des tourelles de 50 %
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177114
+    m_Localized: Booster de tourelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177115
+    m_Localized: "La cadence de tir des tourelles augmente \xE0 mesure que les ennemis
+      se rapprochent."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177116
+    m_Localized: "Grenouille dor\xE9e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177117
+    m_Localized: "Gagnez 1 pi\xE8ce d'or \xE0 chaque fois qu'une mouche est mang\xE9e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177118
+    m_Localized: Hache
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177119
+    m_Localized: Hache d'or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177120
+    m_Localized: "Lance une hache infligeant 2 % des PV max si les PV de l'ennemi
+      sont inf\xE9rieurs ou \xE9gaux \xE0 1 %<br>(Port\xE9e infinie)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177121
+    m_Localized: "Miroir argent\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177122
+    m_Localized: Miroir d'or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177123
+    m_Localized: "Inflige des d\xE9g\xE2ts \xE9quivalents \xE0 1 % des PV max par
+      seconde (port\xE9e infinie)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177124
+    m_Localized: Pot de fleurs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177125
+    m_Localized: Pot de fleurs luxuriant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177126
+    m_Localized: "Gagnez 1 pi\xE8ce d'or \xE0 chaque fois que la porte est attaqu\xE9e."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177127
+    m_Localized: Tourelle automatique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177128
+    m_Localized: "Tourelle dor\xE9e"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177129
+    m_Localized: "Gagnez de l'or \xE0 chaque attaque"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177130
+    m_Localized: Mouton
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177131
+    m_Localized: "G\xE9n\xE8re de l'or chaque seconde. Plus d'or lorsque des alli\xE9s
+      meurent."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177132
+    m_Localized: BOUTIQUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177133
+    m_Localized: Personnage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177134
+    m_Localized: Maison
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177135
+    m_Localized: BOOSTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177136
+    m_Localized: "Ma\xEEtrise"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177137
+    m_Localized: "Mode class\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177138
+    m_Localized: "Mode D\xE9fi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177139
+    m_Localized: "D\xE9but du match"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177140
+    m_Localized: Correspondance en cours... @1sec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177141
+    m_Localized: Recherche de joueur...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177142
+    m_Localized: "Touchez pour d\xE9marrer !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177143
+    m_Localized: "Match termin\xE9 !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177144
+    m_Localized: "Gagnez une r\xE9compense"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177145
+    m_Localized: "D\xE9faite"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177146
+    m_Localized: Allongez-vous sur le lit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177147
+    m_Localized: Acheter Lit Lv.2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177148
+    m_Localized: Atteignez le niveau de porte 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177149
+    m_Localized: Acheter un lit niveau 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177150
+    m_Localized: Acheter Lit Lv.4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177151
+    m_Localized: "Achetez des tourelles \xE0 moiti\xE9 prix"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177152
+    m_Localized: Acheter un lit niveau 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177153
+    m_Localized: Achetez @1/2 Dynamo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177154
+    m_Localized: Acheter un lit niveau 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177155
+    m_Localized: Acheter la tourelle niveau 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177156
+    m_Localized: Construire du minerai de cuivre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177157
+    m_Localized: "Vous avez termin\xE9 le tutoriel !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107414622208
+    m_Localized: Allongez-vous sur le lit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731072
+    m_Localized: Construire @2/@3 @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731073
+    m_Localized: Construire @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177158
+    m_Localized: Le cauchemar s'intensifie...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177159
+    m_Localized: Le cauchemar est excitant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177160
+    m_Localized: "Le cauchemar est enrag\xE9 !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177161
+    m_Localized: Fermier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177162
+    m_Localized: "D\xE9panneur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177163
+    m_Localized: "La fille \xE0 la lampe"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177164
+    m_Localized: Mineur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177165
+    m_Localized: Scientifique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177166
+    m_Localized: Cuisinier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177167
+    m_Localized: Installez 2 tourelles gratuitement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177168
+    m_Localized: "Installation gratuite d'une station de r\xE9paration"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177169
+    m_Localized: Installation gratuite de 4 lampes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177170
+    m_Localized: "20 % de r\xE9duction sur tous les min\xE9raux"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177171
+    m_Localized: "40 % de r\xE9duction sur tous les g\xE9n\xE9rateurs<br>Commencez
+      avec 10 unit\xE9s d'\xE9nergie"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177172
+    m_Localized: Vitesse d'attaque de toutes les tourelles +15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177173
+    m_Localized: Achat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177174
+    m_Localized: "S\xE9lectionner"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177175
+    m_Localized: Choisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177176
+    m_Localized: "R\xC9PARATION"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177177
+    m_Localized: Gratuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177178
+    m_Localized: SORTIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177179
+    m_Localized: Voulez-vous abandonner et quitter le jeu ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177180
+    m_Localized: "R\xE9clamez x@1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177181
+    m_Localized: "R\xE9clamer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177182
+    m_Localized: "Mise \xE0 jour \xE0 venir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177183
+    m_Localized: TOI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177184
+    m_Localized: Continuer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177185
+    m_Localized: "Poss\xE9d\xE9 par : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177186
+    m_Localized: Pas de lampe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177187
+    m_Localized: Max
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177188
+    m_Localized: "*Rires inqui\xE9tants"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177189
+    m_Localized: '*Attaque de poudre de papillon'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177190
+    m_Localized: Classement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177191
+    m_Localized: "N\xE9cessaire pour construire une lampe"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177192
+    m_Localized: Lancer de marteau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177193
+    m_Localized: "\xC9tourdit l'ennemi pendant 1 seconde et inflige 2 % des PV max
+      en d\xE9g\xE2ts"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177194
+    m_Localized: Protection divine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177195
+    m_Localized: Rend la porte invincible pendant 1 seconde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177196
+    m_Localized: Surchauffer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177197
+    m_Localized: "La vitesse d'attaque de la tourelle est doubl\xE9e pendant 1 seconde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177198
+    m_Localized: Nuit @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177199
+    m_Localized: Top 1%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177200
+    m_Localized: Base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177201
+    m_Localized: Minerai
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177202
+    m_Localized: Garde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177203
+    m_Localized: "Pi\xE8ge"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177204
+    m_Localized: Chamois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177205
+    m_Localized: "Ticket de suppression de publicit\xE9s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177206
+    m_Localized: Gemme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177207
+    m_Localized: Pack Boost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177208
+    m_Localized: "D\xE9bloqu\xE9 apr\xE8s 1 victoire en mode class\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264308215808
+    m_Localized: Langue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518976
+    m_Localized: "Param\xE8tre"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518977
+    m_Localized: Restaurer l'achat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26769077342035968
+    m_Localized: "La boutique est en cours de chargement. Veuillez r\xE9essayer dans
+      un instant."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36309656806072320
+    m_Localized: "Prochaine r\xE9compense dans : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36332500168450048
+    m_Localized: "Disponible pour r\xE9clamation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838760452096
+    m_Localized: "Vous pouvez r\xE9clamer votre r\xE9compense de pr\xE9sence. Connectez-vous
+      maintenant\_!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589440
+    m_Localized: "Jusqu'\xE0 r\xE9initialisation : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589441
+    m_Localized: "Jusqu'\xE0 la prochaine r\xE9compense : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589442
+    m_Localized: "Vous avez r\xE9clam\xE9 toutes les r\xE9compenses !"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37780864751869952
+    m_Localized: "Pr\xE9sence"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186609254400
+    m_Localized: "R\xE9compense en ligne"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391744
+    m_Localized: "Capacit\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391745
+    m_Localized: La puissance d'attaque des tourelles augmente de @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391746
+    m_Localized: Les points de vie de la porte augmentent de 1 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391747
+    m_Localized: "La port\xE9e d'attaque des tourelles augmente de @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391748
+    m_Localized: Les chances de coup critique de la tourelle augmentent de @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391749
+    m_Localized: "Les d\xE9g\xE2ts critiques des tourelles augmentent de @1%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391750
+    m_Localized: La vitesse d'attaque des tourelles augmente de @1%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391751
+    m_Localized: La production d'or du lit augmente de @1.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391752
+    m_Localized: "La capacit\xE9 de r\xE9paration des portes augmente de 1 % en fonction
+      des PV."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391753
+    m_Localized: "La capacit\xE9 de la station de r\xE9paration augmente de 1 % en
+      fonction des PV."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391754
+    m_Localized: "La production d'\xE9nergie du g\xE9n\xE9rateur augmente de @1."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391755
+    m_Localized: Les chances de double attaque de la tour augmentent de 1 %.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40160811676049408
+    m_Localized: "Poss\xE9d\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40328723019833344
+    m_Localized: Nuit de cauchemar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40348539273322496
+    m_Localized: "R\xE9clamations restantes : @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705138491392
+    m_Localized: "Regardez une publicit\xE9 pour recevoir 50 gemmes et 1 bonus al\xE9atoire."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705184628736
+    m_Localized: "Gagnez 100 pi\xE8ces d'or ou d'\xE9nergie au d\xE9but de la partie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231047860224
+    m_Localized: "Vous pouvez r\xE9parer la porte pour restaurer ses points de vie."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803264
+    m_Localized: La tourelle surchauffe temporairement, augmentant ainsi sa vitesse
+      d'attaque.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803265
+    m_Localized: "Rend la porte invincible pendant une certaine dur\xE9e."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803266
+    m_Localized: "Lance un marteau pour \xE9tourdir les ennemis et leur infliger
+      des d\xE9g\xE2ts."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716072067072
+    m_Localized: "*Obtenable en terminant la nuit 10 du mode D\xE9fi."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220096
+    m_Localized: "*D\xE9bloqu\xE9 en atteignant le Diamant 4 (2400) en mode class\xE9."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716118204417
+    m_Localized: "*Obtenable en compl\xE9tant la connexion du jour 2."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220097
+    m_Localized: "*Obtenable en compl\xE9tant la connexion du jour 7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521555472384
+    m_Localized: Utiliser Target
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521559666688
+    m_Localized: "Regardez la publicit\xE9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344381321216
+    m_Localized: Vous ne pouvez pas l'acheter car vous n'avez pas atteint le rang
+      requis.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344414875648
+    m_Localized: Il n'y a pas assez de confiture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486656
+    m_Localized: Voulez-vous quitter la partie ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486657
+    m_Localized: Quitter le jeu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486658
+    m_Localized: Oui
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486659
+    m_Localized: Non
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260928
+    m_Localized: "R\xE9solution"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260929
+    m_Localized: "Mode fen\xEAtr\xE9"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

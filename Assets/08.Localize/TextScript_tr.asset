@@ -1,0 +1,1021 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: TextScript_tr
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: cc1218b9f41eafd4cba5907c35c21c4a, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 9781141594112
+    m_Localized: "\uD55C\uAD6D\uC5B4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982720
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982721
+    m_Localized: "\u65E5\u672C\u8A9E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781149982722
+    m_Localized: "\u7B80\u4F53\u4E2D\u6587"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177024
+    m_Localized: "\u7E41\u9AD4\u4E2D\u6587"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177025
+    m_Localized: Deutsch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177026
+    m_Localized: "espa\xF1ol"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177027
+    m_Localized: "G\xFCncelleme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15216660432052224
+    m_Localized: Taret
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9823531126251520
+    m_Localized: "Jenerat\xF6r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15218835740712960
+    m_Localized: Yatak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15219586214944768
+    m_Localized: "Kap\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15221875206021120
+    m_Localized: "Bak\u0131r Cevheri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177028
+    m_Localized: Tohum Kulesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177029
+    m_Localized: "M\u0131s\u0131r Kulesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177030
+    m_Localized: "S\xFCt Kulesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177031
+    m_Localized: Ekmek Kulesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177032
+    m_Localized: "\xC7atal Taret"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177033
+    m_Localized: "K\xFCrek Kulesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177034
+    m_Localized: Orak Kulesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177035
+    m_Localized: Kol Taret
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177036
+    m_Localized: "\xC7atal Taret"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177037
+    m_Localized: "G\xFCrz Kulesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177038
+    m_Localized: "K\u0131l\u0131\xE7 Kulesi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177039
+    m_Localized: "Ba\u015F taret"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177040
+    m_Localized: Taret
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177041
+    m_Localized: "Kap\u0131 Seviye 1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177042
+    m_Localized: "Kap\u0131 Seviye 2"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177043
+    m_Localized: "Kap\u0131 Seviye 3"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177044
+    m_Localized: "Kap\u0131 Seviye 4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177045
+    m_Localized: "Kap\u0131 Seviye 5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177046
+    m_Localized: "Kap\u0131 Seviye 6"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177047
+    m_Localized: "Kap\u0131 Seviye 7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177048
+    m_Localized: "Kap\u0131 Seviye 8"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177049
+    m_Localized: "Kap\u0131 Seviye 9"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177050
+    m_Localized: "Kap\u0131 Seviye 10"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177051
+    m_Localized: "Kap\u0131 Seviye 11"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177052
+    m_Localized: "Kap\u0131 Seviye 12"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177053
+    m_Localized: "Kap\u0131 Seviye 13"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177054
+    m_Localized: Yatak Seviye 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177055
+    m_Localized: Yatak Seviyesi 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177056
+    m_Localized: Yatak Seviyesi 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177057
+    m_Localized: Yatak Seviyesi 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177058
+    m_Localized: Yatak Seviyesi 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177059
+    m_Localized: Yatak Seviyesi 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177060
+    m_Localized: Yatak Seviyesi 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177061
+    m_Localized: Yatak Seviyesi 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177062
+    m_Localized: Yatak Seviyesi 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177063
+    m_Localized: Yatak Seviyesi 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177064
+    m_Localized: Dinamo Seviye 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177065
+    m_Localized: Dinamo Seviye 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177066
+    m_Localized: Dinamo Seviye 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177067
+    m_Localized: Dinamo Seviye 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177068
+    m_Localized: Dinamo Seviye 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177069
+    m_Localized: Dinamo Seviye 6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177070
+    m_Localized: Dinamo Seviye 7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177071
+    m_Localized: Dinamo Seviye 8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177072
+    m_Localized: Dinamo Seviye 9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177073
+    m_Localized: Dinamo Seviye 10
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177074
+    m_Localized: "Bak\u0131r Cevheri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177075
+    m_Localized: "G\xFCm\xFC\u015F cevheri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177076
+    m_Localized: "Alt\u0131n Cevheri"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177077
+    m_Localized: Elmas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177078
+    m_Localized: "\xDCretim: @1 alt\u0131n/s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177079
+    m_Localized: "\xDCretim: @1 enerji/s"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177080
+    m_Localized: "Sald\u0131r\u0131: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177081
+    m_Localized: "Aral\u0131k: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177082
+    m_Localized: 'HP: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177083
+    m_Localized: "Kap\u0131y\u0131 y\xFCkseltir.<br>Sadece bir kez kullan\u0131labilir!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177084
+    m_Localized: "Reklam\u0131 \u0130zle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177085
+    m_Localized: 'Gerekli: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177086
+    m_Localized: Satmak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177087
+    m_Localized: "Binay\u0131 yerle bir ediyor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177088
+    m_Localized: Maksimum Seviye!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177089
+    m_Localized: "Yata\u011Fa git ve uzan!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177090
+    m_Localized: "@1'e y\xFCkseltin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177091
+    m_Localized: "Yap\u0131 @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177092
+    m_Localized: Lamba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177093
+    m_Localized: "Rastgele bir taret in\u015Fa etmek i\xE7in lamba kullan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177094
+    m_Localized: "Tamir \u0130stasyonu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177095
+    m_Localized: "Kap\u0131 HP'sinin %2'sini her saniyede geri kazan\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177096
+    m_Localized: "B\xFCy\xFC Engelleyici"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177097
+    m_Localized: "D\xFC\u015Fman\u0131n yetene\u011Fini iptal etme \u015Fans\u0131
+      %30<br>Bekleme s\xFCresi: 30 saniye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177098
+    m_Localized: "Enerji Kalkan\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177099
+    m_Localized: "Kap\u0131n\u0131n can\u0131 azald\u0131\u011F\u0131nda 3 saniye
+      boyunca yenilmezlik sa\u011Flar.<br>Bekleme s\xFCresi: 120 saniye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177100
+    m_Localized: "Alt\u0131n Sand\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177101
+    m_Localized: "Kule her sald\u0131r\u0131da alt\u0131n kazan\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177102
+    m_Localized: "So\u011Futucu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177103
+    m_Localized: "Kap\u0131ya sald\u0131ran d\xFC\u015Fmanlar\u0131n sald\u0131r\u0131
+      h\u0131z\u0131 %20 daha yava\u015Ft\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177104
+    m_Localized: Tuzak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177105
+    m_Localized: "Can\u0131 %20 veya daha az ise d\xFC\u015Fman\u0131 2 saniye boyunca
+      yava\u015Flat\u0131r.<br>Bekleme s\xFCresi: 120 saniye"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177106
+    m_Localized: "Dikenli \xC7al\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177107
+    m_Localized: "Kap\u0131ya sald\u0131ran d\xFC\u015Fmanlara saniyede %1 maksimum
+      can puan\u0131 hasar verir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177108
+    m_Localized: Giyotin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177109
+    m_Localized: "Can\u0131n\u0131z\u0131n %10'unu maksimum can\u0131n\u0131zdan
+      d\xFC\u015F\xFCr\xFCr.<br>Can\u0131n\u0131z %20 veya daha azsa. Bekleme s\xFCresi:
+      120 saniye."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177110
+    m_Localized: Teleskop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177111
+    m_Localized: "Taret sald\u0131r\u0131 menzilini %20 art\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177112
+    m_Localized: Uydu Anteni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177113
+    m_Localized: "Taret sald\u0131r\u0131 h\u0131z\u0131n\u0131 %50 art\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177114
+    m_Localized: "Taret G\xFC\xE7lendirici"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177115
+    m_Localized: "Daha yak\u0131n d\xFC\u015Fmanlar, taretin ate\u015F h\u0131z\u0131n\u0131
+      art\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177116
+    m_Localized: "Alt\u0131n Kurba\u011Fa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177117
+    m_Localized: "Sinek her yendi\u011Finde 1 alt\u0131n kazan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177118
+    m_Localized: Balta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177119
+    m_Localized: "Alt\u0131n Balta"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177120
+    m_Localized: "D\xFC\u015Fman\u0131n can\u0131 %1'in alt\u0131ndaysa, maksimum
+      can\u0131n\u0131n %2'si kadar hasar veren bir balta f\u0131rlat\u0131r.<br>(Sonsuz
+      menzil)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177121
+    m_Localized: "G\xFCm\xFC\u015F Ayna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177122
+    m_Localized: "Alt\u0131n Ayna"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177123
+    m_Localized: Saniyede maksimum HP'nin %1'i kadar hasar verir<br>(Sonsuz menzil)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177124
+    m_Localized: "\xC7i\xE7ek Saks\u0131s\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177125
+    m_Localized: "G\xFCr \xC7i\xE7ek Saks\u0131s\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177126
+    m_Localized: "Kap\u0131ya her sald\u0131r\u0131ld\u0131\u011F\u0131nda 1 alt\u0131n
+      kazan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177127
+    m_Localized: Otomatik Taret
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177128
+    m_Localized: "Alt\u0131n Kule"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177129
+    m_Localized: "Her sald\u0131r\u0131da alt\u0131n kazan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177130
+    m_Localized: Koyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177131
+    m_Localized: "Her saniye alt\u0131n \xFCretir.<br>M\xFCttefikler \xF6ld\xFC\u011F\xFCnde
+      daha fazla alt\u0131n \xFCretir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177132
+    m_Localized: "MA\u011EAZA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177133
+    m_Localized: Karakter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177134
+    m_Localized: Ev
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177135
+    m_Localized: ARTIRMAK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177136
+    m_Localized: "Ustal\u0131k"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177137
+    m_Localized: "S\u0131ralama Modu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177138
+    m_Localized: Meydan Okuma Modu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177139
+    m_Localized: "Ma\xE7\u0131 Ba\u015Flat"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177140
+    m_Localized: "E\u015Fle\u015Ftirme... @1sn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177141
+    m_Localized: Oyuncuyu bulma...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177142
+    m_Localized: "Ba\u015Flatmak i\xE7in dokunun!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177143
+    m_Localized: "Ma\xE7 tamamland\u0131!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177144
+    m_Localized: "\xD6d\xFCl Kazan"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177145
+    m_Localized: Yenmek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177146
+    m_Localized: "Yata\u011Fa uzan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177147
+    m_Localized: "2. Seviye Yatak Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177148
+    m_Localized: "2. Kat Kap\u0131s\u0131na Ula\u015F\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177149
+    m_Localized: "3. Seviye Yatak Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177150
+    m_Localized: "4. Seviye Yatak Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177151
+    m_Localized: "1/2 Taret sat\u0131n al\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177152
+    m_Localized: "5. Seviye Yatak Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177153
+    m_Localized: "Dynamo'yu 1/2'den sat\u0131n al\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177154
+    m_Localized: "7. Seviye Yatak Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177155
+    m_Localized: "5. Seviye Taret Sat\u0131n Al"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177156
+    m_Localized: "Bak\u0131r cevheri \xFCretimi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177157
+    m_Localized: "E\u011Fitimi tamamlad\u0131n\u0131z!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107414622208
+    m_Localized: "Yata\u011Fa uzan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731072
+    m_Localized: "Yap\u0131 @2/@3 @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15205107481731073
+    m_Localized: "Yap\u0131 @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177158
+    m_Localized: "Kabus gittik\xE7e \u015Fiddetleniyor..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177159
+    m_Localized: "Kabus heyecanl\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177160
+    m_Localized: "Kabus \xF6fkeden kuduruyor!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177161
+    m_Localized: "\xC7ift\xE7i"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177162
+    m_Localized: Tamirci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177163
+    m_Localized: "Lamba K\u0131z\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177164
+    m_Localized: Madenci
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177165
+    m_Localized: "Bilim adam\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177166
+    m_Localized: "\u015Eef"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177167
+    m_Localized: "2 taret kurun<br>\xFCcretsiz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177168
+    m_Localized: "1 adet tamir istasyonu kurulumu \xFCcretsiz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177169
+    m_Localized: "4 lambay\u0131 \xFCcretsiz olarak tak\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177170
+    m_Localized: "T\xFCm minerallerde %20 indirim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177171
+    m_Localized: "T\xFCm jenerat\xF6rlerde %40 indirim<br>10 enerji ile ba\u015Flay\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177172
+    m_Localized: "T\xFCm taretlerin sald\u0131r\u0131 h\u0131z\u0131 +%15"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177173
+    m_Localized: "Sat\u0131n almak"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177174
+    m_Localized: "Se\xE7me"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177175
+    m_Localized: "Se\xE7ildi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177176
+    m_Localized: "TAM\u0130RAT"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177177
+    m_Localized: "\xD6zg\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177178
+    m_Localized: "\xC7IKI\u015E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177179
+    m_Localized: "Oyunu b\u0131rak\u0131p gitmek mi istiyorsunuz?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177180
+    m_Localized: x@1'i talep et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177181
+    m_Localized: "\u0130ddia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177182
+    m_Localized: "Yak\u0131nda G\xFCncelleme Gelecek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177183
+    m_Localized: SEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177184
+    m_Localized: Devam etmek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177185
+    m_Localized: 'Sahip olunan: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177186
+    m_Localized: Lamba Yok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177187
+    m_Localized: Maksimum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177188
+    m_Localized: "*\xDCrk\xFCt\xFCc\xFC kahkaha"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177189
+    m_Localized: "*G\xFCve tozu sald\u0131r\u0131s\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177190
+    m_Localized: Liderlik Tablosu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177191
+    m_Localized: "Lamba yap\u0131m\u0131 i\xE7in gerekli."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177192
+    m_Localized: "\xC7eki\xE7 atma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177193
+    m_Localized: "D\xFC\u015Fman\u0131 1 saniye boyunca sersemletir ve maksimum can\u0131n\u0131n
+      %2'si kadar hasar verir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177194
+    m_Localized: Kutsal Koruma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177195
+    m_Localized: "Kap\u0131y\u0131 1 saniyeli\u011Fine yenilmez hale getirir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177196
+    m_Localized: "A\u015F\u0131r\u0131 \u0131s\u0131nma"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177197
+    m_Localized: "Taret sald\u0131r\u0131 h\u0131z\u0131 1 saniye boyunca iki kat\u0131na
+      \xE7\u0131kar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177198
+    m_Localized: Gece @1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177199
+    m_Localized: En iyi %1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177200
+    m_Localized: Temel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177201
+    m_Localized: Cevher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177202
+    m_Localized: Koruma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177203
+    m_Localized: Tuzak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177204
+    m_Localized: Buff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177205
+    m_Localized: "Reklamlar\u0131 Kald\u0131r Bileti"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177206
+    m_Localized: "De\u011Ferli Ta\u015F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177207
+    m_Localized: "G\xFC\xE7lendirme Paketi"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9781154177208
+    m_Localized: "S\u0131ralama Modunda @1 galibiyet ald\u0131ktan sonra kilidi a\xE7\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264308215808
+    m_Localized: Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518976
+    m_Localized: Ayar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25095264379518977
+    m_Localized: "Sat\u0131n Al\u0131m\u0131 Geri Y\xFCkle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26769077342035968
+    m_Localized: "Ma\u011Faza y\xFCkleniyor. L\xFCtfen bir s\xFCre sonra tekrar deneyin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36309656806072320
+    m_Localized: "Sonraki \xF6d\xFCl: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36332500168450048
+    m_Localized: Talep edilebilir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838760452096
+    m_Localized: "Kat\u0131l\u0131m \xF6d\xFCl\xFCn\xFCz\xFC alabilirsiniz. \u015Eimdi
+      giri\u015F yap\u0131n!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589440
+    m_Localized: "S\u0131f\u0131rlanana kadar: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589441
+    m_Localized: "Bir sonraki \xF6d\xFCle kadar: @1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37405838806589442
+    m_Localized: "T\xFCm \xF6d\xFClleri ald\u0131n\u0131z!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37780864751869952
+    m_Localized: "Kat\u0131l\u0131m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186609254400
+    m_Localized: "\xC7evrimi\xE7i \xD6d\xFCl"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391744
+    m_Localized: Yetenek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391745
+    m_Localized: "Taretin sald\u0131r\u0131 g\xFCc\xFC %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391746
+    m_Localized: "Kap\u0131 HP'si %1 oran\u0131nda artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391747
+    m_Localized: "Taretin sald\u0131r\u0131 menzili %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391748
+    m_Localized: "Taretin kritik vuru\u015F \u015Fans\u0131 %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391749
+    m_Localized: "Taretin kritik hasar\u0131 %1 oran\u0131nda artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391750
+    m_Localized: "Taret sald\u0131r\u0131 h\u0131z\u0131 %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391751
+    m_Localized: "Yatak alt\u0131n \xFCretimi %1 art\u0131yor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391752
+    m_Localized: "Kap\u0131 onar\u0131m yetene\u011Fi, HP'ye ba\u011Fl\u0131 olarak
+      %1 oran\u0131nda artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391753
+    m_Localized: "Tamir istasyonunun kapasitesi HP'ye ba\u011Fl\u0131 olarak %1 oran\u0131nda
+      artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391754
+    m_Localized: "Jenerat\xF6r\xFCn enerji \xFCretimi %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39206186655391755
+    m_Localized: "Kulenin \xE7ift sald\u0131r\u0131 \u015Fans\u0131 %1 artar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40160811676049408
+    m_Localized: Sahip olunan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40328723019833344
+    m_Localized: Kabus Gecesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40348539273322496
+    m_Localized: 'Kalan talepler: @1'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705138491392
+    m_Localized: "50 Elmas ve 1 rastgele g\xFC\xE7lendirme kazanmak i\xE7in bir reklam
+      izleyin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40546705184628736
+    m_Localized: "Oyunun ba\u015F\u0131nda 100 Alt\u0131n veya Enerji kazan\u0131n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231047860224
+    m_Localized: "Kap\u0131y\u0131 tamir ederek HP'sini geri y\xFCkleyebilirsiniz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803264
+    m_Localized: "Taretin bir s\xFCreli\u011Fine a\u015F\u0131r\u0131 \u0131s\u0131nmas\u0131na
+      neden olarak sald\u0131r\u0131 h\u0131z\u0131n\u0131 art\u0131r\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803265
+    m_Localized: "Kap\u0131y\u0131 belirli bir s\xFCre boyunca yenilmez hale getirir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40641231089803266
+    m_Localized: "D\xFC\u015Fmanlar\u0131 sersemletmek ve hasar vermek i\xE7in bir
+      \xE7eki\xE7 f\u0131rlat\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716072067072
+    m_Localized: "*10. Gece M\xFCcadele Modunu tamamlayarak elde edilebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220096
+    m_Localized: "*S\u0131ralama Modunda Elmas 4 (2400) seviyesine ula\u015F\u0131ld\u0131\u011F\u0131nda
+      kilidi a\xE7\u0131l\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40688716118204417
+    m_Localized: "*2. G\xFCn giri\u015Fini tamamlayarak elde edilebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40696380873220097
+    m_Localized: "*7. G\xFCn giri\u015Fini tamamlayarak elde edilebilir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521555472384
+    m_Localized: Hedefi Kullan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40699521559666688
+    m_Localized: "Reklam\u0131 \u0130zle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344381321216
+    m_Localized: "Hen\xFCz gerekli r\xFCtbeye ula\u015Fmad\u0131\u011F\u0131n\u0131z
+      i\xE7in sat\u0131n alamazs\u0131n\u0131z."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344414875648
+    m_Localized: "Re\xE7el yeterli de\u011Fil."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486656
+    m_Localized: "Oyunu b\u0131rakmak ister misin?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486657
+    m_Localized: "Oyundan \xC7\u0131k\u0131\u015F"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486658
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486659
+    m_Localized: HAYIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260928
+    m_Localized: "\xC7\xF6z\xFCn\xFCrl\xFCk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260929
+    m_Localized: Pencere modu
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

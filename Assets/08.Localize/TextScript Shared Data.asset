@@ -963,6 +963,38 @@ MonoBehaviour:
     m_Key: watch_ad
     m_Metadata:
       m_Items: []
+  - m_Id: 90295344381321216
+    m_Key: not_reach_rank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90295344414875648
+    m_Key: not_enough_gem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486656
+    m_Key: exit_game_ask
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486657
+    m_Key: exit_game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486658
+    m_Key: yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90311812204486659
+    m_Key: no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260928
+    m_Key: resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90318462139260929
+    m_Key: window_mode
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
