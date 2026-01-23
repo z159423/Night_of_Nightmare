@@ -82,6 +82,11 @@ public class LocalDataManager
         get => PlayerPrefs.GetInt("PlayerWinCount", 0);
         set { PlayerPrefs.SetInt("PlayerWinCount", value); IsSave = true; }
     }
+    public int PlayerRankWinCount
+    {
+        get => PlayerPrefs.GetInt("PlayerRankWinCount", 0);
+        set { PlayerPrefs.SetInt("PlayerRankWinCount", value); IsSave = true; }
+    }
 
     public int PlayerGameCount
     {

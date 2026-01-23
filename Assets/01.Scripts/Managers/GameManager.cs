@@ -349,6 +349,7 @@ public class GameManager : MonoBehaviour
 
         Managers.LocalData.PlayerWinCount++;
         Managers.LocalData.PlayerGameCount++;
+        TryUnlockWinCountAchievements();
 
         int point = 0;
 
@@ -364,6 +365,7 @@ public class GameManager : MonoBehaviour
                 }
                 Managers.LocalData.ChallengeModeLevel = challengeLevel + 1;
             }
+            TryUnlockChallengeAchievements(challengeLevel);
         }
         else
         {
@@ -371,6 +373,8 @@ public class GameManager : MonoBehaviour
             point = Random.Range(pointRange.Item1, pointRange.Item2);
 
             Managers.LocalData.PlayerRankingPoint += point;
+            TryUnlockRankWinAchievement();
+            TryUnlockTierAchievements();
         }
 
         GoHome();
@@ -384,6 +388,63 @@ public class GameManager : MonoBehaviour
         inGame = false;
     }
 
+    private void TryUnlockWinCountAchievements()
+    {
+        int winCount = Managers.LocalData.PlayerWinCount;
+        if (winCount >= 10)
+            Managers.SteamAchievement.UnlockAchievement("ach_1_win_count_10");
+        if (winCount >= 100)
+            Managers.SteamAchievement.UnlockAchievement("ach_2_win_count_100");
+    }
+
+    private void TryUnlockRankWinAchievement()
+    {
+        Managers.LocalData.PlayerRankWinCount++;
+        if (Managers.LocalData.PlayerRankWinCount == 1)
+            Managers.SteamAchievement.UnlockAchievement("ach_3_rank_first_win");
+    }
+
+    private void TryUnlockTierAchievements()
+    {
+        int highestTier = Managers.LocalData.PlayerHighestTier;
+        if (highestTier >= (int)Define.Tier.Bronze4)
+            Managers.SteamAchievement.UnlockAchievement("ach_4_rank_bronze");
+        if (highestTier >= (int)Define.Tier.Silver4)
+            Managers.SteamAchievement.UnlockAchievement("ach_5_rank_silver");
+        if (highestTier >= (int)Define.Tier.Gold4)
+            Managers.SteamAchievement.UnlockAchievement("ach_6_rank_gold");
+        if (highestTier >= (int)Define.Tier.Platinum4)
+            Managers.SteamAchievement.UnlockAchievement("ach_7_rank_platinum");
+        if (highestTier >= (int)Define.Tier.Emerald4)
+            Managers.SteamAchievement.UnlockAchievement("ach_8_rank_emerald");
+        if (highestTier >= (int)Define.Tier.Diamond4)
+            Managers.SteamAchievement.UnlockAchievement("ach_9_rank_diamond");
+        if (highestTier >= (int)Define.Tier.Master4)
+            Managers.SteamAchievement.UnlockAchievement("ach_10_rank_master");
+        if (highestTier >= (int)Define.Tier.GrandMaster)
+            Managers.SteamAchievement.UnlockAchievement("ach_11_rank_grand_master");
+        if (highestTier >= (int)Define.Tier.Challenger)
+            Managers.SteamAchievement.UnlockAchievement("ach_12_rank_challenger");
+    }
+
+    private void TryUnlockChallengeAchievements(int level)
+    {
+        switch (level)
+        {
+            case 1:
+                Managers.SteamAchievement.UnlockAchievement("ach_13_challenge_mode_1_clear");
+                break;
+            case 5:
+                Managers.SteamAchievement.UnlockAchievement("ach_14_challenge_mode_5_clear");
+                break;
+            case 10:
+                Managers.SteamAchievement.UnlockAchievement("ach_15_challenge_mode_10_clear");
+                break;
+            case 20:
+                Managers.SteamAchievement.UnlockAchievement("ach_16_challenge_mode_20_clear");
+                break;
+        }
+    }
     public IEnumerator GetResources()
     {
         while (true)

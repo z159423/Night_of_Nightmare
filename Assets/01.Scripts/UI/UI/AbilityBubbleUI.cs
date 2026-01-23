@@ -70,28 +70,42 @@ public class AbilityBubbleUI : UI_Base
         GetTextMesh(Texts.DescText).text = ability.GetAbilityDesc();
         GetTextMesh(Texts.PriceText).text = ability.cost.ToString();
 
-        // if (isAdditional ? Managers.Ability.HasAdditionalAbility(abilityIndex) : Managers.Ability.HasAbility(abilityIndex))
-        // {
-        //     GetButton(Buttons.PurchaseBtn).gameObject.SetActive(false);
-        // }
-        // else
-        // {
+        // 구매 버튼 이벤트 등록 (항상 등록)
+        GetButton(Buttons.PurchaseBtn).AddButtonEvent(() =>
+        {
+            // 랭크 체크
+            var playerTier = Managers.LocalData.PlayerHighestTier;
+            if (!IsTierHigherOrEqual((Define.Tier)playerTier, ability.needTier))
+            {
+                Managers.UI.ShowNotificationPopup("not_reach_rank", 2);
+                return;
+            }
+
+            // 잼 체크
+            if (Managers.LocalData.PlayerGemCount < ability.cost)
+            {
+                Managers.UI.ShowNotificationPopup("not_enough_gem", 2);
+                return;
+            }
+
+            // 구매 실행
+            if (isAdditional)
+            {
+                Managers.Ability.PurchaseAdditionalAbility(abilityIndex);
+            }
+            else
+            {
+                Managers.Ability.PurchaseAbility(abilityIndex);
+            }
+        });
+
+        // 구매 가능 여부에 따라 버튼 스프라이트 변경
         if (isAdditional ? !Managers.Ability.CanPurchaseAdditionalAbility(abilityIndex) : !Managers.Ability.CanPurchaseAbility(abilityIndex))
+        {
             GetButton(Buttons.PurchaseBtn).image.sprite = sprites[1];
+        }
         else
         {
-            GetButton(Buttons.PurchaseBtn).AddButtonEvent(() =>
-            {
-                if (isAdditional)
-                {
-                    Managers.Ability.PurchaseAdditionalAbility(abilityIndex);
-                }
-                else
-                {
-                    Managers.Ability.PurchaseAbility(abilityIndex);
-                }
-            });
-
             GetButton(Buttons.PurchaseBtn).image.sprite = sprites[0];
         }
 
@@ -108,5 +122,10 @@ public class AbilityBubbleUI : UI_Base
     public void UpdateUI()
     {
         Setting(abilityIndex, isAdditional);
+    }
+
+    private bool IsTierHigherOrEqual(Define.Tier current, Define.Tier required)
+    {
+        return (int)current >= (int)required;
     }
 }

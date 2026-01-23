@@ -28,7 +28,8 @@ public class UI_GameScene_Home : UI_Scene
         SettingBtn,
         AttendanceBtn,
         SessionRewardBtn,
-        RandomBoxRvBtn
+        RandomBoxRvBtn,
+        ExitBtn
     }
 
     enum Texts
@@ -36,7 +37,7 @@ public class UI_GameScene_Home : UI_Scene
         GemText,
         TicketCount,
         SessionRewardText,
-        RandomBoxRvCountText
+        RandomBoxRvCountText,
     }
 
     enum Images
@@ -339,6 +340,18 @@ public class UI_GameScene_Home : UI_Scene
             Managers.UI.ShowPopupUI<SessionReward_Popup>();
         });
 
+        GetButton(Buttons.ExitBtn).AddButtonEvent(() =>
+        {
+            var popup = Managers.UI.ShowPopupUI<SelectQ_Popup>();
+
+            popup.Setting(() =>
+            {
+                Application.Quit();
+            }, () =>
+            {
+                // No action on cancel
+            }, "exit_game_ask");
+        });
 
         // random reward popup disabled
     }
@@ -515,12 +528,17 @@ public class UI_GameScene_Home : UI_Scene
         GetButton(Buttons.ChallengeModeBtn).transform.DOLocalMoveX(0f, 0).SetEase(Ease.InCubic)
             .OnStart(() => GetButton(Buttons.ChallengeModeBtn).transform.localScale = Vector3.zero)
             .OnComplete(() => GetButton(Buttons.ChallengeModeBtn).transform.DOScale(1, 0.3f));
+
+        GetButton(Buttons.ExitBtn).transform.DOLocalMoveX(0f, 0).SetEase(Ease.InCubic)
+            .OnStart(() => GetButton(Buttons.ExitBtn).transform.localScale = Vector3.zero)
+            .OnComplete(() => GetButton(Buttons.ExitBtn).transform.DOScale(1, 0.3f));
     }
 
     private void AnimateGameButtonsOut()
     {
         GetButton(Buttons.RankModeBtn).transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic);
         GetButton(Buttons.ChallengeModeBtn).transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic);
+        GetButton(Buttons.ExitBtn).transform.DOScale(0f, 0.5f).SetEase(Ease.InCubic);
     }
 
     private void AnimateLowerMenu(LowerBtnTypes from, LowerBtnTypes to)

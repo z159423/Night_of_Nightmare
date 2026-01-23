@@ -62,7 +62,15 @@ public class Language_Popup : UI_Popup
             var button = languageItem.GetComponent<Button>();
             var text = languageItem.GetComponentInChildren<TextMeshProUGUI>();
 
-            text.text = locale.Identifier.CultureInfo.NativeName;
+            // 중국어 간체/번체 구분
+            string displayName = locale.Identifier.CultureInfo.NativeName;
+
+            if (locale.Identifier.CultureInfo.DisplayName.Contains("Simplified"))
+                displayName = "简体中文"; // 간체
+            else if (locale.Identifier.CultureInfo.DisplayName.Contains("Traditional"))
+                displayName = "繁體中文"; // 번체
+
+            text.text = displayName;
 
             button.onClick.AddListener(() =>
             {

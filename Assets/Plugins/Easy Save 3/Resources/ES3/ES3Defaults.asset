@@ -30,6 +30,7 @@ MonoBehaviour:
     serializationDepthLimit: 64
     assemblyNames:
     - Assembly-CSharp-firstpass
+    - com.rlabrecque.steamworks.net
     - Assembly-CSharp
     - PsdPlugin
     - Cinemachine
@@ -43,6 +44,7 @@ MonoBehaviour:
     - AssetUsageDetector.Editor
     - VFolders
     - VInspector
+    - com.rlabrecque.steamworks.net.editor
     - NavMeshComponentsTestsPlaymode
     - NavMeshComponentsTestsEditmode
     - Purchasing.Common
