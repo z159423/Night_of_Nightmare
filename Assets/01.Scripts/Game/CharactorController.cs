@@ -27,6 +27,10 @@ public class CharactorController : MonoBehaviour
     private Vector3? cameraTargetPos = null;
     private float cameraSmoothSpeed = 25; // 값이 클수록 더 빠르게 따라감
 
+    [SerializeField] private float cameraMoveSpeed = 0.8f;
+
+    private Vector3 accumulatedMove = Vector3.zero; // 누적 이동 벡터
+
     private void Start()
     {
         // 처음에는 조이스틱 UI를 숨김
@@ -56,6 +60,40 @@ public class CharactorController : MonoBehaviour
 
     private void Update()
     {
+        accumulatedMove = Vector3.zero; // 매 프레임 시작 시 초기화
+
+        // 키보드 입력 처리 (WASD 및 화살표 키)
+        if (Managers.Camera.currentMapCameraMode == CameraManager.MapCameraMode.Player)
+        {
+            Vector2 keyboardInput = Vector2.zero;
+
+            // WASD 입력
+            if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
+                keyboardInput.y += 1;
+            if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
+                keyboardInput.y -= 1;
+            if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
+                keyboardInput.x -= 1;
+            if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
+                keyboardInput.x += 1;
+
+            // 키보드 입력이 있으면 이동 벡터 저장
+            if (keyboardInput.magnitude > 0)
+            {
+                Vector2 moveDir = keyboardInput.normalized;
+
+                float x = moveDir.x == 0 ? Random.Range(-0.01f, 0.01f) : moveDir.x;
+                accumulatedMove = new Vector3(x, keyboardInput.y, 0) * maxSpeed * Time.deltaTime;
+                playerCharactor.OnMove();
+
+            }
+            else if (!isDragging)
+            {
+                // 키보드 입력도 없고 드래그도 안하면 정지
+                playerCharactor.OnMoveStop();
+            }
+        }
+
         if (Input.GetMouseButtonDown(0))
         {
             if (IsPointerOverUI())
@@ -95,13 +133,8 @@ public class CharactorController : MonoBehaviour
                     float distanceRatio = clampedDirection.magnitude / maxDistance;
                     Vector2 moveDir = clampedDirection.normalized;
 
-                    Vector3 move = new Vector3(moveDir.x, moveDir.y, 0) * (maxSpeed * distanceRatio) * Time.deltaTime;
-
-                    if (player != null)
-                    {
-                        player.Move(move);
-                        playerCharactor.OnMove();
-                    }
+                    accumulatedMove = new Vector3(moveDir.x, moveDir.y, 0) * (maxSpeed * distanceRatio) * Time.deltaTime;
+                    playerCharactor.OnMove();
                 }
             }
 
@@ -130,7 +163,6 @@ public class CharactorController : MonoBehaviour
 
                 if (isDragging)
                 {
-                    float cameraMoveSpeed = 0.67f;
                     Vector3 move = new Vector3(-dragDelta.x, -dragDelta.y, 0) * cameraMoveSpeed * Time.deltaTime;
 
                     if (mapVirtualCamera != null)
@@ -230,6 +262,12 @@ public class CharactorController : MonoBehaviour
                 cameraTargetPos.Value,
                 Time.deltaTime * cameraSmoothSpeed
             );
+        }
+
+        // 누적된 이동 벡터가 있으면 마지막에 한 번만 이동
+        if (accumulatedMove != Vector3.zero && player != null)
+        {
+            player.Move(accumulatedMove);
         }
     }
 

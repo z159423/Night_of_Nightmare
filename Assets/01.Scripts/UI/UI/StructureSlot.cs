@@ -127,7 +127,14 @@ public class StructureSlot : UI_Base
         this.level = level;
         this.rvUpgradeType = data.RVUpgradeTo;
 
-        if (!data.CanUpgrade(Managers.Game.playerData, level, out string reason))
+        // RVUpgradeTo가 있는 경우 해당 구조물 데이터로 체크
+        StructureData checkData = data;
+        if (rvUpgradeType != Define.StructureType.None && upgrade)
+        {
+            checkData = Managers.Game.GetStructureData(rvUpgradeType);
+        }
+
+        if (!checkData.CanUpgrade(Managers.Game.playerData, 0, out string reason))
         {
             if (reason == "MAX_LEVEL")
             {
@@ -140,16 +147,43 @@ public class StructureSlot : UI_Base
         GetTextMesh(Texts.DescText).text = GetDesc();
         SetIcon();
 
-        if (rvUpgradeType != Define.StructureType.None && upgrade && data.rvOnlyStructure)
-        {
-            GetButton(Buttons.RVBtn).gameObject.SetActive(false);
-        }
+        // RVBtn은 더 이상 사용하지 않음
+        GetButton(Buttons.RVBtn).gameObject.SetActive(false);
 
         GetButton(Buttons.Button).onClick.AddListener(() =>
         {
-            if (_data.CanPurchase(Managers.Game.playerData, out string reason, level, upgrade))
+            StructureData purchaseData = _data;
+            int purchaseLevel = level;
+            
+            // RVUpgradeTo가 있는 경우 해당 구조물 데이터와 레벨 0으로 체크
+            if (rvUpgradeType != Define.StructureType.None && upgrade)
             {
-                onPurcahse?.Invoke();
+                purchaseData = Managers.Game.GetStructureData(rvUpgradeType);
+                purchaseLevel = 0;
+            }
+
+            if (purchaseData.CanPurchase(Managers.Game.playerData, out string reason, purchaseLevel, rvUpgradeType != Define.StructureType.None ? false : upgrade))
+            {
+                // RVUpgradeTo 구조물로 업그레이드하는 특수 케이스 처리
+                if (rvUpgradeType != Define.StructureType.None && upgrade && thisStructure != null)
+                {
+                    // 비용 차감
+                    Managers.Game.playerData.UseResource(purchaseData.upgradeCoin[0], purchaseData.upgradeEnergy.Length > 0 ? purchaseData.upgradeEnergy[0] : 0);
+                    
+                    // RVUpgradeTo 타입의 새 구조물 생성 (레벨 0으로 시작)
+                    var structure = Managers.Game.BuildStructure(Managers.Game.playerData, rvUpgradeType, Managers.Game.selectedTile);
+                    
+                    // 기존 구조물 제거
+                    thisStructure.DestroyStructure();
+                    
+                    GameObserver.Call(GameObserverType.Game.OnChangeStructure);
+                    exitAction?.Invoke();
+                }
+                else
+                {
+                    // 일반 업그레이드는 콜백으로 처리
+                    onPurcahse?.Invoke();
+                }
             }
             return;
         });
@@ -159,7 +193,19 @@ public class StructureSlot : UI_Base
 
     void UpdateUI()
     {
-        if (_data.CanPurchase(Managers.Game.playerData, out string reason, level, upgrade))
+        StructureData displayData = _data;
+        int displayLevel = level;
+        bool isRvUpgrade = false;
+        
+        // RVUpgradeTo가 있는 경우 해당 구조물 데이터로 표시
+        if (rvUpgradeType != Define.StructureType.None && upgrade)
+        {
+            displayData = Managers.Game.GetStructureData(rvUpgradeType);
+            displayLevel = 0;
+            isRvUpgrade = true;
+        }
+
+        if (displayData.CanPurchase(Managers.Game.playerData, out string reason, displayLevel, isRvUpgrade ? false : upgrade))
         {
             GetButton(Buttons.Button).GetComponent<Image>().sprite = btnSprites[0]; // 활성화된 버튼 이미지
 
@@ -193,16 +239,34 @@ public class StructureSlot : UI_Base
             }
         }
 
-        if (_data.upgradeCoin.Length > 0 && _data.GetPurchaseCoin(level, Managers.Game.playerData) > 0)
+        // RVUpgradeTo가 있으면 해당 구조물의 upgradeCoin[0]을 가격으로 표시
+        if (isRvUpgrade)
         {
-            GetImage(Images.CoinSlot).gameObject.SetActive(true);
-            GetTextMesh(Texts.CoinText).text = _data.GetPurchaseCoin(level, Managers.Game.playerData).ToString();
-        }
+            if (displayData.upgradeCoin.Length > 0 && displayData.upgradeCoin[0] > 0)
+            {
+                GetImage(Images.CoinSlot).gameObject.SetActive(true);
+                GetTextMesh(Texts.CoinText).text = displayData.upgradeCoin[0].ToString();
+            }
 
-        if (_data.upgradeEnergy.Length > 0 && _data.GetPurchaseEnergy(level, Managers.Game.playerData) > 0)
+            if (displayData.upgradeEnergy.Length > 0 && displayData.upgradeEnergy[0] > 0)
+            {
+                GetImage(Images.EnergySlot).gameObject.SetActive(true);
+                GetTextMesh(Texts.EnergyText).text = displayData.upgradeEnergy[0].ToString();
+            }
+        }
+        else
         {
-            GetImage(Images.EnergySlot).gameObject.SetActive(true);
-            GetTextMesh(Texts.EnergyText).text = _data.GetPurchaseEnergy(level, Managers.Game.playerData).ToString();
+            if (_data.upgradeCoin.Length > 0 && _data.GetPurchaseCoin(level, Managers.Game.playerData) > 0)
+            {
+                GetImage(Images.CoinSlot).gameObject.SetActive(true);
+                GetTextMesh(Texts.CoinText).text = _data.GetPurchaseCoin(level, Managers.Game.playerData).ToString();
+            }
+
+            if (_data.upgradeEnergy.Length > 0 && _data.GetPurchaseEnergy(level, Managers.Game.playerData) > 0)
+            {
+                GetImage(Images.EnergySlot).gameObject.SetActive(true);
+                GetTextMesh(Texts.EnergyText).text = _data.GetPurchaseEnergy(level, Managers.Game.playerData).ToString();
+            }
         }
     }
 

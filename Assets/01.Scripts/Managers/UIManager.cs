@@ -17,7 +17,7 @@ public class UIManager : MonoBehaviour
 {
     public Dictionary<uiParticleMarkerType, Transform> uiParticleMarkers = new Dictionary<uiParticleMarkerType, Transform>();
 
-    int _order = -10;
+    int _order = -1000000;
 
     List<UI_Popup> _popupList = new List<UI_Popup>();
 

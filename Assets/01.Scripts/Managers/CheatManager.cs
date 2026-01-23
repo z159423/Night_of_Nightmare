@@ -77,7 +77,7 @@ public class CheatManager : MonoBehaviour
         }
 
         // PC에서는 F12 키로 치트 패널 열기
-        if (Input.GetKeyDown(KeyCode.F12))
+        if (Input.GetKeyDown(KeyCode.F12) && (cheatPanel == null || !cheatPanel.activeSelf))
         {
             ToggleCheatPanel();
         }
