@@ -1,3 +1,7 @@
+#if !(UNITY_STANDALONE_WIN || UNITY_STANDALONE_LINUX || UNITY_STANDALONE_OSX || STEAMWORKS_WIN || STEAMWORKS_LIN_OSX)
+#define DISABLESTEAMWORKS
+#endif
+
 using System.Collections;
 using System.Collections.Generic;
 using Cinemachine;
@@ -7,6 +11,9 @@ using System.Linq;
 using static Define;
 using NavMeshPlus.Components;
 using UnityEngine.AI;
+#if !DISABLESTEAMWORKS
+using Steamworks;
+#endif
 
 public class GameManager : MonoBehaviour
 {
@@ -57,6 +64,10 @@ public class GameManager : MonoBehaviour
 
     public bool enemyGodMode = false;
     public bool playerDoorGodMode = false;
+
+    public const int DemoMaxPlayCount = 3;
+    public static bool DemoVersion = true;
+    public uint demoPurchaseAppId = 0;
 
 
     public List<HomeCharactor> homeCharactors = new List<HomeCharactor>();
@@ -336,6 +347,7 @@ public class GameManager : MonoBehaviour
         isChallengeMode = false;
         inGame = false;
 
+        RegisterDemoPlayIfNeeded();
         Managers.LocalData.PlayerGameCount++;
     }
 
@@ -386,6 +398,53 @@ public class GameManager : MonoBehaviour
 
         isChallengeMode = false;
         inGame = false;
+
+        RegisterDemoPlayIfNeeded();
+    }
+
+    private void RegisterDemoPlayIfNeeded()
+    {
+        if (!DemoVersion)
+            return;
+
+        Managers.LocalData.DemoPlayCount++;
+    }
+
+    public bool IsDemoLimitReached()
+    {
+        return DemoVersion && Managers.LocalData.DemoPlayCount >= DemoMaxPlayCount;
+    }
+
+    public void OpenSteamStorePage()
+    {
+        uint appId = GetDemoStoreAppId();
+        if (appId == 0)
+        {
+            Debug.LogWarning("[GameManager] Demo store app id is not set.");
+            return;
+        }
+
+#if !DISABLESTEAMWORKS
+        if (SteamManager.Initialized)
+        {
+            SteamFriends.ActivateGameOverlayToStore(new AppId_t(appId), EOverlayToStoreFlag.k_EOverlayToStoreFlag_None);
+            return;
+        }
+#endif
+
+        Application.OpenURL($"https://store.steampowered.com/app/{appId}");
+    }
+
+    private uint GetDemoStoreAppId()
+    {
+        if (demoPurchaseAppId != 0)
+            return demoPurchaseAppId;
+
+#if !DISABLESTEAMWORKS
+        return SteamUtils.GetAppID().m_AppId;
+#else
+        return 0;
+#endif
     }
 
     private void TryUnlockWinCountAchievements()

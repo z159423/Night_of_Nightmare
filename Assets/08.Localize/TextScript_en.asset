@@ -997,6 +997,11 @@ MonoBehaviour:
     m_Localized: Windowed mode
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: Thank you for playing the demo version<br> Would you like to proceed
+      to the purchase page?
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

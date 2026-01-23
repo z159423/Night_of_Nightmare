@@ -257,12 +257,18 @@ public class UI_GameScene_Home : UI_Scene
 
         GetButton(Buttons.RankModeBtn).AddButtonEvent(() =>
         {
+            if (TryHandleDemoEnd())
+                return;
+
             var popup = Managers.UI.ShowPopupUI<Match_Making_Popup>();
             popup.Setting(false, 0);
         }, true);
 
         GetButton(Buttons.ChallengeModeBtn).AddButtonEvent(() =>
         {
+            if (TryHandleDemoEnd())
+                return;
+
             Managers.UI.ShowPopupUI<ChallengeMode_Popup>();
         });
 
@@ -658,5 +664,15 @@ public class UI_GameScene_Home : UI_Scene
     void ShowSideMenu(bool show)
     {
         sideMenu.DOAnchorPosX(show ? -110 : 110, 0.5f).SetEase(Ease.OutCubic);
+    }
+
+    private bool TryHandleDemoEnd()
+    {
+        if (!Managers.Game.IsDemoLimitReached())
+            return false;
+
+        var popup = Managers.UI.ShowPopupUI<SelectQ_Popup>();
+        popup.Setting(() => Managers.Game.OpenSteamStorePage(), () => { }, "demo_end");
+        return true;
     }
 }

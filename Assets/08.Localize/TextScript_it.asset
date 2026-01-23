@@ -1008,6 +1008,11 @@ MonoBehaviour:
     m_Localized: "Modalit\xE0 finestra"
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: Grazie per aver giocato alla versione demo<br> Vuoi procedere alla
+      pagina di acquisto?
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

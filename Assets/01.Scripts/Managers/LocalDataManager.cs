@@ -94,6 +94,12 @@ public class LocalDataManager
         set { PlayerPrefs.SetInt("PlayerGameCount", value); IsSave = true; }
     }
 
+    public int DemoPlayCount
+    {
+        get => PlayerPrefs.GetInt("DemoPlayCount", 0);
+        set { PlayerPrefs.SetInt("DemoPlayCount", Mathf.Max(0, value)); IsSave = true; }
+    }
+
     public int PlayerRankingPoint
     {
         get => PlayerPrefs.GetInt("PlayerRankingPoint", 0);

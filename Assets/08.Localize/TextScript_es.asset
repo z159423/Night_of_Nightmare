@@ -1010,6 +1010,11 @@ MonoBehaviour:
     m_Localized: Modo ventana
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: "Gracias por jugar la versi\xF3n demo<br>\xBFQuieres pasar a la
+      p\xE1gina de compra?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

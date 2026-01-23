@@ -1016,6 +1016,12 @@ MonoBehaviour:
     m_Localized: Pencere modu
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: "Demo s\xFCr\xFCm\xFCn\xFC oynad\u0131\u011F\u0131n\u0131z i\xE7in
+      te\u015Fekk\xFCr ederiz.<br> Sat\u0131n alma sayfas\u0131na ge\xE7mek ister
+      misiniz?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

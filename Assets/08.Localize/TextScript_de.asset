@@ -1016,6 +1016,11 @@ MonoBehaviour:
     m_Localized: Fenstermodus
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: "Vielen Dank, dass Sie die Demoversion gespielt haben.<br> M\xF6chten
+      Sie zur Kaufseite wechseln?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

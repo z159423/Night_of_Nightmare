@@ -1012,6 +1012,11 @@ MonoBehaviour:
     m_Localized: "Mode fen\xEAtr\xE9"
     m_Metadata:
       m_Items: []
+  - m_Id: 90686400138600448
+    m_Localized: "Merci d'avoir jou\xE9 \xE0 la version d\xE9mo.<br> Souhaitez-vous
+      acc\xE9der \xE0 la page d'achat\_?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
