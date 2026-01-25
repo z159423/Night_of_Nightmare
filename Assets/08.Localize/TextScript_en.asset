@@ -998,8 +998,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 90686400138600448
-    m_Localized: Thank you for playing the demo version<br> Would you like to proceed
+    m_Localized: Thank you for playing the demo version<br>Would you like to proceed
       to the purchase page?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: This is not available in the demo version.<br>Would you like to
+      proceed to the purchase page?
     m_Metadata:
       m_Items: []
   references:

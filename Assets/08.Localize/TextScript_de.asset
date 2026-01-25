@@ -732,7 +732,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177188
-    m_Localized: '*Unheimliches Lachen'
+    m_Localized: '*Gruseliges Lachen'
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177189
@@ -916,7 +916,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 39206186655391755
     m_Localized: "Die Chance auf einen Doppelangriff des Turms erh\xF6ht sich um
-      @1%."
+      1 %."
     m_Metadata:
       m_Items: []
   - m_Id: 40160811676049408
@@ -1017,8 +1017,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 90686400138600448
-    m_Localized: "Vielen Dank, dass Sie die Demoversion gespielt haben.<br> M\xF6chten
-      Sie zur Kaufseite wechseln?"
+    m_Localized: "Vielen Dank, dass Sie die Demoversion gespielt haben.<br>M\xF6chten
+      Sie zur Kaufseite gelangen?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: "Dies ist in der Demoversion nicht verf\xFCgbar.<br>M\xF6chten Sie
+      zur Kaufseite gelangen?"
     m_Metadata:
       m_Items: []
   references:

@@ -424,8 +424,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177115
-    m_Localized: "La cadence de tir des tourelles augmente \xE0 mesure que les ennemis
-      se rapprochent."
+    m_Localized: Les ennemis plus proches augmentent la cadence de tir des tourelles
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177116
@@ -458,8 +457,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177123
-    m_Localized: "Inflige des d\xE9g\xE2ts \xE9quivalents \xE0 1 % des PV max par
-      seconde (port\xE9e infinie)"
+    m_Localized: "Inflige 1 % des PV max par seconde (Port\xE9e infinie)"
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177124
@@ -753,8 +751,8 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177193
-    m_Localized: "\xC9tourdit l'ennemi pendant 1 seconde et inflige 2 % des PV max
-      en d\xE9g\xE2ts"
+    m_Localized: "\xC9tourdit l'ennemi pendant 1 seconde et inflige 2 % de ses PV
+      max en d\xE9g\xE2ts"
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177194
@@ -960,7 +958,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 40696380873220096
-    m_Localized: "*D\xE9bloqu\xE9 en atteignant le Diamant 4 (2400) en mode class\xE9."
+    m_Localized: "*Se d\xE9bloque en atteignant le Diamant 4 (2400) en mode class\xE9."
     m_Metadata:
       m_Items: []
   - m_Id: 40688716118204417
@@ -1013,8 +1011,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 90686400138600448
-    m_Localized: "Merci d'avoir jou\xE9 \xE0 la version d\xE9mo.<br> Souhaitez-vous
+    m_Localized: "Merci d'avoir jou\xE9 \xE0 la version d\xE9mo.<br>Souhaitez-vous
       acc\xE9der \xE0 la page d'achat\_?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: "Cette fonctionnalit\xE9 n'est pas disponible dans la version de
+      d\xE9monstration.<br>Souhaitez-vous acc\xE9der \xE0 la page d'achat\_?"
     m_Metadata:
       m_Items: []
   references:

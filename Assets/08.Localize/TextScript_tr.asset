@@ -365,7 +365,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177101
-    m_Localized: "Kule her sald\u0131r\u0131da alt\u0131n kazan\u0131r."
+    m_Localized: "Kule, her sald\u0131r\u0131 ba\u015F\u0131na alt\u0131n kazan\u0131r."
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177102
@@ -1018,8 +1018,13 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 90686400138600448
     m_Localized: "Demo s\xFCr\xFCm\xFCn\xFC oynad\u0131\u011F\u0131n\u0131z i\xE7in
-      te\u015Fekk\xFCr ederiz.<br> Sat\u0131n alma sayfas\u0131na ge\xE7mek ister
+      te\u015Fekk\xFCr ederiz.<br>Sat\u0131n alma sayfas\u0131na ge\xE7mek ister
       misiniz?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: "Bu \xF6zellik demo s\xFCr\xFCm\xFCnde mevcut de\u011Fil.<br>Sat\u0131n
+      alma sayfas\u0131na ge\xE7mek ister misiniz?"
     m_Metadata:
       m_Items: []
   references:

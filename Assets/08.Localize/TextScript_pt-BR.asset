@@ -227,7 +227,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177067
-    m_Localized: "D\xEDnamo N\xEDvel 4"
+    m_Localized: "D\xEDnamo Nv.4"
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177068
@@ -401,7 +401,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 9781154177109
     m_Localized: "Causa dano equivalente a 10% da vida m\xE1xima se a vida estiver
-      em 20% ou menos. Tempo de recarga: 120 segundos."
+      em 20% ou menos. Recarga: 120 segundos."
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177110
@@ -1013,8 +1013,13 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 90686400138600448
-    m_Localized: "Obrigado por jogar a vers\xE3o demo.<br> Deseja prosseguir para
+    m_Localized: "Obrigado por jogar a vers\xE3o demo.<br>Deseja prosseguir para
       a p\xE1gina de compra?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: "Esta op\xE7\xE3o n\xE3o est\xE1 dispon\xEDvel na vers\xE3o de demonstra\xE7\xE3o.<br>Deseja
+      prosseguir para a p\xE1gina de compra?"
     m_Metadata:
       m_Items: []
   references:

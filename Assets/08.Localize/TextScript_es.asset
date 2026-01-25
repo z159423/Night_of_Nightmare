@@ -163,7 +163,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177051
-    m_Localized: Puerta Nvl.11
+    m_Localized: Puerta Lv.11
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177052
@@ -191,7 +191,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177058
-    m_Localized: Cama nivel 5
+    m_Localized: Cama Nvl.5
     m_Metadata:
       m_Items: []
   - m_Id: 9781154177059
@@ -963,7 +963,8 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 40688716118204417
-    m_Localized: "*Se obtiene completando el inicio de sesi\xF3n del d\xEDa 2."
+    m_Localized: "*Se puede obtener completando el inicio de sesi\xF3n del d\xEDa
+      2."
     m_Metadata:
       m_Items: []
   - m_Id: 40696380873220097
@@ -1013,6 +1014,11 @@ MonoBehaviour:
   - m_Id: 90686400138600448
     m_Localized: "Gracias por jugar la versi\xF3n demo<br>\xBFQuieres pasar a la
       p\xE1gina de compra?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91230805056577536
+    m_Localized: "Esto no est\xE1 disponible en la versi\xF3n demo.<br>\xBFQuieres
+      pasar a la p\xE1gina de compra?"
     m_Metadata:
       m_Items: []
   references:

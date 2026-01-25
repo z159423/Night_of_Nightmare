@@ -999,6 +999,10 @@ MonoBehaviour:
     m_Key: demo_end
     m_Metadata:
       m_Items: []
+  - m_Id: 91230805056577536
+    m_Key: demo_challenge_no
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

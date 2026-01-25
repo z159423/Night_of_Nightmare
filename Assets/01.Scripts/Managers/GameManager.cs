@@ -435,6 +435,28 @@ public class GameManager : MonoBehaviour
         Application.OpenURL($"https://store.steampowered.com/app/{appId}");
     }
 
+    public void OpenSteamWishlistPage()
+    {
+        uint appId = GetDemoStoreAppId();
+        if (appId == 0)
+        {
+            Debug.LogWarning("[GameManager] Demo store app id is not set.");
+            return;
+        }
+
+        string url = $"https://store.steampowered.com/app/{appId}/?utm_source=demo_wishlist";
+
+#if !DISABLESTEAMWORKS
+        if (SteamManager.Initialized)
+        {
+            SteamFriends.ActivateGameOverlayToWebPage(url, EActivateGameOverlayToWebPageMode.k_EActivateGameOverlayToWebPageMode_Default);
+            return;
+        }
+#endif
+
+        Application.OpenURL(url);
+    }
+
     private uint GetDemoStoreAppId()
     {
         if (demoPurchaseAppId != 0)

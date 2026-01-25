@@ -266,6 +266,13 @@ public class UI_GameScene_Home : UI_Scene
 
         GetButton(Buttons.ChallengeModeBtn).AddButtonEvent(() =>
         {
+            if (GameManager.DemoVersion)
+            {
+                var popup = Managers.UI.ShowPopupUI<SelectQ_Popup>();
+                popup.Setting(() => Managers.Game.OpenSteamStorePage(), () => { }, "demo_challenge_no");
+                return;
+            }
+
             if (TryHandleDemoEnd())
                 return;
 
@@ -281,6 +288,13 @@ public class UI_GameScene_Home : UI_Scene
 
         GetButton(Buttons.ChallengeLockBtn).AddButtonEvent(() =>
         {
+            if (GameManager.DemoVersion)
+            {
+                var popup = Managers.UI.ShowPopupUI<SelectQ_Popup>();
+                popup.Setting(() => Managers.Game.OpenSteamStorePage(), () => { }, "demo_challenge_no");
+                return;
+            }
+
             var btn = GetButton(Buttons.ChallengeLockBtn);
             btn.transform.DOScale(1.15f, 0.12f).SetEase(Ease.Linear).OnComplete(() =>
             {
@@ -360,6 +374,12 @@ public class UI_GameScene_Home : UI_Scene
         });
 
         // random reward popup disabled
+
+        if (GameManager.DemoVersion)
+        {
+            GetButton(Buttons.AttendanceBtn).gameObject.SetActive(false);
+            GetButton(Buttons.SessionRewardBtn).gameObject.SetActive(false);
+        }
     }
 
     void UpdateUI()
